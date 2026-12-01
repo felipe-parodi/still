@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Still — Meditation Clips</title>
+  <meta name="description" content="Curated meditation clips by duration and speaker, plus an offline silent timer.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Still">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#f5f1ea" id="meta-theme-color">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/bell.js" defer></script>
+  <script src="js/store.js" defer></script>
+  <script src="js/player.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div id="app">
+    <main id="screen-sit" class="screen" aria-label="Sit"></main>
+    <main id="screen-library" class="screen" aria-label="Library" hidden></main>
+    <main id="screen-timer" class="screen" aria-label="Silent Timer" hidden></main>
+    <main id="screen-practice" class="screen" aria-label="Practice" hidden></main>
+  </div>
+
+  <!-- Persistent Mini-Player (above tab bar when player is minimized) -->
+  <div id="mini-player" class="mini-player" hidden role="region" aria-label="Now Playing">
+    <button class="mini-body" data-act="player-open">
+      <div class="mini-dot" id="mini-dot"></div>
+      <div class="mini-meta">
+        <div class="mini-title" id="mini-title"></div>
+        <div class="mini-sub" id="mini-sub"></div>
+      </div>
+    </button>
+    <button class="mini-btn" id="mini-toggle" data-act="player-toggle" aria-label="Play or pause"></button>
+    <button class="mini-btn subtle" data-act="player-close" aria-label="Close player">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="mini-progress"><span id="mini-progress-fill"></span></div>
+  </div>
+
+  <!-- Bottom iOS Tab Bar -->
+  <nav class="tabbar" id="tabbar" aria-label="Primary navigation">
+    <button data-tab="sit" class="active" aria-current="page">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/></svg>
+      <span>Sit</span>
+    </button>
+    <button data-tab="library">
+      <svg viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h11"/></svg>
+      <span>Library</span>
+    </button>
+    <button data-tab="timer">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M12 9.5V13l2.5 1.8M9.5 3h5"/></svg>
+      <span>Timer</span>
+    </button>
+    <button data-tab="practice">
+      <svg viewBox="0 0 24 24"><path d="M5 19V12M10 19V7M15 19v-9M20 19V5"/></svg>
+      <span>Practice</span>
+    </button>
+  </nav>
+
+  <!-- Full-Screen Now Playing Sheet -->
+  <section id="player-sheet" class="player-sheet" hidden role="dialog" aria-modal="true" aria-label="Player">
+    <header class="pl-head">
+      <button class="icon-btn" data-act="player-min" aria-label="Minimize player">
+        <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="pl-source-pill" id="pl-source-pill"></div>
+      <div class="pl-head-right">
+        <button class="icon-btn" id="pl-dim-btn" data-act="player-dim" aria-label="Dim screen for eyes closed" title="Dim screen">
+          <svg viewBox="0 0 24 24"><path d="M20.2 14.4A8.2 8.2 0 0 1 9.6 3.8a8.4 8.4 0 1 0 10.6 10.6z"/></svg>
+        </button>
+        <button class="icon-btn" id="pl-fav-btn" data-act="player-fav" aria-label="Save favorite"></button>
+      </div>
+    </header>
+
+    <div class="pl-scroll">
+      <!-- Visual Stage: Direct Audio breathing orb OR YouTube embed -->
+      <div class="pl-stage" id="pl-stage">
+        <div class="pl-audio-stage" id="pl-audio-stage">
+          <div class="orb-wrap" id="pl-orb">
+            <div class="orb-ring r1"></div>
+            <div class="orb-ring r2"></div>
+            <div class="orb-core">
+              <span class="orb-initials" id="pl-initials"></span>
+            </div>
+          </div>
+          <div class="pl-audio-note" id="pl-audio-note">Plays with screen locked &amp; AirPods</div>
+        </div>
+        <div class="pl-yt-stage" id="pl-yt-stage" hidden>
+          <div class="yt-frame-wrap">
+            <div id="yt-mount"></div>
+          </div>
+          <div class="pl-yt-note">Tap the video to start on iPhone · Tap moon to dim for eyes closed</div>
+        </div>
+      </div>
+
+      <div class="pl-info">
+        <div class="pl-speaker-row">
+          <button class="pl-speaker-link" id="pl-speaker" data-act="player-speaker"></button>
+          <span class="pl-tradition" id="pl-tradition"></span>
+        </div>
+        <h1 class="pl-title" id="pl-title"></h1>
+        <p class="pl-desc" id="pl-desc"></p>
+        <div class="pl-excerpt-row" id="pl-excerpt-row" hidden>
+          <span class="pl-excerpt-lbl" id="pl-excerpt-lbl"></span>
+          <button class="text-btn" id="pl-full-toggle" data-act="player-full-toggle"></button>
+        </div>
+      </div>
+
+      <div class="pl-error" id="pl-error" hidden>
+        <p id="pl-error-msg"></p>
+        <div class="pl-error-actions">
+          <button class="pill-btn" data-act="player-retry">Retry</button>
+          <a class="pill-btn accent" id="pl-error-link" target="_blank" rel="noopener noreferrer">Open source</a>
+        </div>
+      </div>
+
+      <!-- Scrubber -->
+      <div class="pl-scrub">
+        <input type="range" id="pl-range" min="0" max="100" value="0" step="1" aria-label="Seek position">
+        <div class="pl-times">
+          <span id="pl-cur">0:00</span>
+          <span id="pl-rem">-0:00</span>
+        </div>
+      </div>
+
+      <!-- Primary Transport -->
+      <div class="pl-transport">
+        <button class="tr-btn" data-act="player-back" aria-label="Back 15 seconds">
+          <svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3L4.5 9"/><path d="M4.5 4.5V9H9"/></svg>
+          <span>15</span>
+        </button>
+        <button class="tr-play" id="pl-play-btn" data-act="player-toggle" aria-label="Play or pause"></button>
+        <button class="tr-btn" data-act="player-fwd" aria-label="Forward 15 seconds">
+          <svg viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3L19.5 9"/><path d="M19.5 4.5V9H15"/></svg>
+          <span>15</span>
+        </button>
+      </div>
+
+      <!-- Secondary Utilities -->
+      <div class="pl-tools">
+        <button class="pl-tool" id="pl-rate-btn" data-act="player-rate">
+          <span class="k">Speed</span>
+          <span class="v" id="pl-rate-val">1.0×</span>
+        </button>
+        <button class="pl-tool" id="pl-amb-btn" data-act="player-ambient">
+          <span class="k">Ambient</span>
+          <span class="v" id="pl-amb-val">Off</span>
+        </button>
+        <button class="pl-tool" id="pl-sleep-btn" data-act="player-sleep">
+          <span class="k">Sleep</span>
+          <span class="v" id="pl-sleep-val">Off</span>
+        </button>
+        <button class="pl-tool" data-act="player-done">
+          <span class="k">Finish</span>
+          <span class="v">Log sit</span>
+        </button>
+      </div>
+
+      <div class="pl-source-footer">
+        <a id="pl-ext-link" target="_blank" rel="noopener noreferrer">Open original source ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eyes-Closed OLED Dim Veil (keeps Wake Lock active with minimal light) -->
+  <div id="dim-veil" class="dim-veil" hidden role="button" tabindex="0" data-act="dim-wake" aria-label="Wake screen">
+    <div class="dim-inner">
+      <div class="dim-halo"></div>
+      <div class="dim-time" id="dim-time">05:00</div>
+      <div class="dim-label" id="dim-label"></div>
+      <div class="dim-hint">Tap anywhere to wake</div>
+    </div>
+  </div>
+
+  <!-- Generic Bottom Sheet Modal -->
+  <div id="sheet-root" class="sheet-root" hidden>
+    <div class="sheet-backdrop" data-act="sheet-close"></div>
+    <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Dialog"></div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Hidden file input for JSON backup restore -->
+  <input type="file" id="restore-file" accept="application/json,.json" hidden>
+</body>
+</html>

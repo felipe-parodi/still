@@ -1,0 +1,7 @@
+node_modules/
+tools/test/out/
+__pycache__/
+*.pyc
+.DS_Store
+data/candidates_*.json
+data/.cache/
