@@ -5,7 +5,7 @@
    (localStorage), with one-tap JSON backup export/import.
    ============================================================ */
 window.StillStore = (() => {
-  const VERSION = '1.2.0'; // keep in sync with sw.js
+  const VERSION = '1.2.1'; // keep in sync with sw.js
   const KEY = 'still:v1';
   const LANGUAGES = [
     { id: 'en', label: 'English', search: 'English inglés' },
@@ -528,12 +528,17 @@ window.StillStore = (() => {
     const recentIds = new Set(state.recent.filter(r => r.playedAt > recentCutoff).map(r => r.clipId));
 
     const language = state.settings.languages;
-    const pool = allClips.filter(c => {
+    const eligible = c => {
       if (language !== 'both' && (c.language || 'en') !== language) return false;
       if (lockScreenOnly && !c.lockScreenReady) return false;
-      if (practice && practice !== 'all' && c.practice !== practice) return false;
-      return c.durationSec >= bucket.min && c.durationSec <= bucket.max;
-    });
+      return !(practice && practice !== 'all' && c.practice !== practice);
+    };
+    let pool = allClips.filter(c => eligible(c) && c.durationSec >= bucket.min && c.durationSec <= bucket.max);
+    // A thin bucket (e.g. Spanish ~3m has one clip) borrows the nearest neighbours in the same language
+    if (pool.length < 3 && practice === 'all') {
+      pool = allClips.filter(c => eligible(c) && c.durationSec > 0
+        && Math.abs(c.durationSec - bucket.target) <= Math.max(240, bucket.target * 0.55));
+    }
 
     const featuredSpeakers = new Set([
       'sam-harris', 'alan-watts', 'anthony-de-mello', 'rob-burbea',

@@ -127,8 +127,12 @@ if (fs.existsSync(catalogPath)) {
   Store.updateSettings({ languages: 'es' });
   for (const b of Store.DURATION_BUCKETS) {
     const matches = Store.matchClipsForDuration(cat.clips, b.id);
-    ok(matches.length && matches.every(c => c.language === 'es' && c.durationSec >= b.min && c.durationSec <= b.max)
-      && matches.some(c => c.lockScreenReady), `Spanish clips and direct audio fit ${b.label}`);
+    const inRange = cat.clips.filter(c => c.language === 'es' && c.durationSec >= b.min && c.durationSec <= b.max).length;
+    const fits = inRange >= 3
+      ? matches.every(c => c.durationSec >= b.min && c.durationSec <= b.max)
+      : matches.length >= 3; // thin bucket borrows nearby lengths
+    ok(matches.length && fits && matches.every(c => c.language === 'es') && matches.some(c => c.lockScreenReady),
+      `Spanish clips and direct audio fit ${b.label} (${matches.length} matches, ${inRange} in range)`);
   }
   const english = cat.clips.find(c => c.language === 'en');
   ok(!Store.matchClipsForDuration([english], '5').length, 'empty Spanish pool stays empty');

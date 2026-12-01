@@ -156,7 +156,8 @@
         if (!lockWanted) lock.release().catch(() => {});
         else {
           screenLock = lock;
-          lock.addEventListener('release', () => { if (screenLock === lock) screenLock = null; });
+          // iOS can drop the lock on its own (low power, call); forget it so the next sync asks again
+          lock.addEventListener('release', () => { if (screenLock === lock) { screenLock = null; lockWanted = false; } });
         }
       } catch (_) {} finally { lockPending = false; }
     }
