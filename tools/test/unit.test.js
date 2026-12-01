@@ -95,6 +95,7 @@ Store.importBackup(JSON.stringify({
 }));
 ok(Store.state.customClips.length === 1 && Store.state.customClips[0].id === 'good', 'importBackup strips javascript: URLs');
 ok(Store.state.settings.dailyGoalMin >= 1, `importBackup clamps invalid dailyGoalMin (${Store.state.settings.dailyGoalMin})`);
+ok(Store.state.settings.languages === 'en' && Store.state.customClips[0].language === 'en', 'older backup and personal clips default to English');
 
 // 6. Catalog schema & bucket coverage checks
 const catalogPath = path.join(ROOT, 'data/catalog.json');
@@ -108,20 +109,67 @@ if (fs.existsSync(catalogPath)) {
 
   const audioCount = cat.clips.filter(c => c.lockScreenReady).length;
   const ytCount = cat.clips.filter(c => c.sourceType === 'youtube').length;
+  const validLanguage = c => Store.LANGUAGES.some(l => l.id === c.language);
+  ok(cat.clips.every(validLanguage) && cat.speakers.every(validLanguage), 'every clip and speaker has a supported language');
   ok(audioCount >= 15, `catalog has >=15 lock-screen audio clips (${audioCount})`);
   ok(ytCount >= 15, `catalog has >=15 YouTube clips (${ytCount})`);
 
   for (const b of Store.DURATION_BUCKETS) {
     const matches = Store.matchClipsForDuration(cat.clips, b.id, { limit: 20 });
     ok(matches.length >= 4, `duration bucket ${b.label} has >=4 matches (${matches.length})`);
+    ok(matches.every(c => c.language === 'en'), `English-only default in ${b.label}`);
   }
 
   // Speaker diversity in top 5 of 5m bucket
   const top5 = Store.matchClipsForDuration(cat.clips, '5', { limit: 5, diversifySpeakers: true });
   const uniqSp = new Set(top5.map(c => c.speakerId)).size;
   ok(uniqSp >= Math.min(4, top5.length), `5m top picks diversify speakers (${uniqSp}/${top5.length})`);
+  Store.updateSettings({ languages: 'es' });
+  for (const b of Store.DURATION_BUCKETS) {
+    const matches = Store.matchClipsForDuration(cat.clips, b.id);
+    ok(matches.length && matches.every(c => c.language === 'es' && c.durationSec >= b.min && c.durationSec <= b.max)
+      && matches.some(c => c.lockScreenReady), `Spanish clips and direct audio fit ${b.label}`);
+  }
+  const english = cat.clips.find(c => c.language === 'en');
+  ok(!Store.matchClipsForDuration([english], '5').length, 'empty Spanish pool stays empty');
+  Store.updateSettings({ languages: 'both' });
+  const both = Store.matchClipsForDuration(cat.clips, '5', { limit: cat.clips.length });
+  ok(new Set(both.map(c => c.language)).size === 2, 'Both includes both spoken languages');
+  Store.importBackup(Store.exportBackup());
+  ok(Store.state.settings.languages === 'both', 'language setting survives backup');
 } else {
-  console.log('note: data/catalog.json not compiled yet; skipping catalog assertions');
+  ok(false, 'compiled catalog is required');
+}
+
+// The media element can report the full length only after a personal clip has loaded.
+{
+  const element = new EventTarget();
+  Object.assign(element, { duration: 1000, currentTime: 0, paused: true, style: {},
+    load() {}, pause() {}, setAttribute() {}, removeAttribute() {} });
+  const actions = new Map();
+  let position;
+  const sandbox = {
+    document: { createElement: () => element, body: { appendChild() {} }, getElementById: () => null },
+    navigator: { mediaSession: {
+      setPositionState: p => { position = p; }, setActionHandler: (name, fn) => actions.set(name, fn),
+    } },
+    location: { href: 'https://still.local/' }, URL, MediaMetadata: class {},
+    StillStore: Store, performance, setTimeout, clearTimeout, setInterval, clearInterval,
+  };
+  sandbox.window = sandbox;
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'js/player.js'), 'utf8'), sandbox);
+  const player = sandbox.StillPlayer;
+  const clip = Store.addCustomClip({ title: 'Personal sit', speaker: 'Guide', sourceType: 'audio',
+    sourceUrl: 'https://example.org/sit.mp3', audioUrl: 'https://example.org/sit.mp3', startSec: 100, durationSec: 0 });
+  player.load(clip, { autoPlay: false });
+  element.dispatchEvent(new Event('loadedmetadata'));
+  ok(clip.durationSec === 900 && player.state.durationSec === 900, 'start-only personal audio stores its excerpt length');
+  ok(position.duration === 900 && position.position === 0, 'lock screen reports time relative to the excerpt');
+  actions.get('seekto')({ seekTime: 200 });
+  ok(element.currentTime === 300, 'lock-screen seek stays inside the same excerpt');
+  ok(player.windowBounds({ startSec: 0, endSec: 995, sourceDurationSec: 1000 }).dur === 995, 'explicit end near EOF is honored');
+  player.close();
+  ok(!actions.get('play') && !position, 'closing clears lock-screen position and handlers');
 }
 
 if (fails) {

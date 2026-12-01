@@ -45,6 +45,7 @@ const MIME = {
     });
   }
   const page = await ctx.newPage();
+  await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' });
 
   await page.goto(BASE, { waitUntil: 'networkidle' });
   await page.waitForSelector('.clip-card');
@@ -69,11 +70,12 @@ const MIME = {
 
   // 1. Sit screen (Light)
   await page.screenshot({ path: path.join(OUT, '01-sit-light.png') });
+  await page.screenshot({ path: path.join(OUT, '01-sit-light-full.png'), fullPage: true });
 
   // 1b. Breath Pacer sheet (Light)
   await page.click('[data-act="open-breath"]');
-  await page.waitForTimeout(200);
-  await page.screenshot({ path: path.join(OUT, '01b-breath-pacer-light.png') });
+  await page.locator('#breath-go').waitFor();
+  await page.screenshot({ path: path.join(OUT, '01b-breath-pacer-light.png'), animations: 'disabled' });
   await page.click('#sheet [data-act="sheet-close"]');
   await page.waitForTimeout(150);
 
@@ -81,24 +83,36 @@ const MIME = {
   await page.click('#tabbar button[data-tab="library"]');
   await page.waitForTimeout(200);
   await page.screenshot({ path: path.join(OUT, '02-library-light.png') });
+  await page.screenshot({ path: path.join(OUT, '02-library-light-full.png'), fullPage: true, clip: { x: 0, y: 0, width: 390, height: 2400 } });
 
   // 3. Timer screen (Light)
   await page.click('#tabbar button[data-tab="timer"]');
   await page.waitForTimeout(200);
   await page.screenshot({ path: path.join(OUT, '03-timer-light.png') });
+  await page.screenshot({ path: path.join(OUT, '03-timer-light-full.png'), fullPage: true });
 
   // 4. Practice screen (Light)
   await page.click('#tabbar button[data-tab="practice"]');
   await page.waitForTimeout(200);
   await page.screenshot({ path: path.join(OUT, '04-practice-light.png') });
-  await page.evaluate(() => window.scrollTo(0, 440));
+  await page.screenshot({ path: path.join(OUT, '04-practice-light-full.png'), fullPage: true });
+  await page.locator('#screen-practice .constellation').scrollIntoViewIfNeeded();
   await page.waitForTimeout(150);
   await page.screenshot({ path: path.join(OUT, '04b-practice-voices-light.png') });
   await page.evaluate(() => window.scrollTo(0, 0));
 
-  // Switch to Dark mode
+  // 4c. Settings sheet, then switch to Dark mode from it
+  await page.click('[data-act="open-settings"]');
+  await page.locator('#sheet [data-act="set-languages"][data-val="es"]').waitFor();
+  await page.screenshot({ path: path.join(OUT, '04c-settings-light.png'), animations: 'disabled' });
   await page.click('[data-act="set-theme"][data-val="dark"]');
   await page.waitForTimeout(150);
+  await page.click('#sheet [data-act="sheet-close"]');
+  await page.waitForTimeout(150);
+
+  await page.click('#tabbar button[data-tab="library"]');
+  await page.selectOption('[data-filter="libLanguage"]', 'es');
+  await page.screenshot({ path: path.join(OUT, '04d-library-spanish-dark.png') });
 
   // 5. Sit screen (Dark)
   await page.click('#tabbar button[data-tab="sit"]');

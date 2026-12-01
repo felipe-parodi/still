@@ -1,14 +1,15 @@
 {
   "meta": {
-    "compiledAt": "2026-11-30",
-    "totalClips": 148,
-    "audioClips": 63,
-    "youtubeClips": 85,
-    "totalSpeakers": 45
+    "compiledAt": "2026-12-01",
+    "totalClips": 194,
+    "audioClips": 93,
+    "youtubeClips": 101,
+    "totalSpeakers": 64
   },
   "speakers": [
     {
       "id": "sam-harris",
+      "language": "en",
       "name": "Sam Harris",
       "tradition": "Secular / Non-Dual",
       "bio": "Neuroscientist, philosopher, and creator of Waking Up. Direct, clear-eyed mindfulness and Dzogchen-inspired pointing-out instructions.",
@@ -16,6 +17,7 @@
     },
     {
       "id": "alan-watts",
+      "language": "en",
       "name": "Alan Watts",
       "tradition": "Zen / Taoism",
       "bio": "Philosopher and interpreter of Zen, Taoism, and Vedanta. Playful, luminous talks and guided listening sessions — existence as something to marvel at and play with.",
@@ -23,6 +25,7 @@
     },
     {
       "id": "anthony-de-mello",
+      "language": "en",
       "name": "Anthony de Mello",
       "tradition": "Jesuit / Non-Dual Humor",
       "bio": "Mischievous, irreverent, psychologically sharp. Pokes fun at ego and social conditioning with warmth and laughter.",
@@ -30,6 +33,7 @@
     },
     {
       "id": "rob-burbea",
+      "language": "en",
       "name": "Rob Burbea",
       "tradition": "Insight / Imaginal",
       "bio": "Deeply respected Insight teacher (Seeing That Frees). Subtle, intellectually rich guidance on energy body, emptiness, soulmaking, and metta.",
@@ -37,6 +41,7 @@
     },
     {
       "id": "thomas-metzinger",
+      "language": "en",
       "name": "Thomas Metzinger",
       "tradition": "Philosophy of Mind",
       "bio": "Philosopher of consciousness (Being No One, The Elephant and the Blind). Rigorous inquiry into pure awareness, the ego tunnel, and self-models.",
@@ -44,6 +49,7 @@
     },
     {
       "id": "james-low",
+      "language": "en",
       "name": "James Low",
       "tradition": "Dzogchen / Playful Awareness",
       "bio": "Psychotherapist and Dzogchen teacher. Dry British humor, effortless presence, and letting the mind play.",
@@ -51,6 +57,7 @@
     },
     {
       "id": "john-vervaeke",
+      "language": "en",
       "name": "John Vervaeke",
       "tradition": "Cognitive Science / Wisdom",
       "bio": "Cognitive scientist (Awakening from the Meaning Crisis). Connects relevance realization, ecology of practices, and embodied meditation.",
@@ -58,6 +65,7 @@
     },
     {
       "id": "ram-dass",
+      "language": "en",
       "name": "Ram Dass",
       "tradition": "Bhakti / Cosmic Humor",
       "bio": "Former Harvard psychologist (Be Here Now). Warm, funny, self-deprecating reminders of loving awareness and life as a cosmic joke.",
@@ -65,6 +73,7 @@
     },
     {
       "id": "terence-mckenna",
+      "language": "en",
       "name": "Terence McKenna",
       "tradition": "Wonder / Consciousness",
       "bio": "Eloquent, eccentric explorer of novelty, imagination, language, and the glorious strangeness of reality.",
@@ -72,6 +81,7 @@
     },
     {
       "id": "ajahn-brahm",
+      "language": "en",
       "name": "Ajahn Brahm",
       "tradition": "Thai Forest / Playful Zen",
       "bio": "Cambridge-trained physicist turned Buddhist monk. Tells ridiculous stories and actively discourages taking spirituality too seriously.",
@@ -79,6 +89,7 @@
     },
     {
       "id": "richard-feynman",
+      "language": "en",
       "name": "Richard Feynman",
       "tradition": "Scientific Wonder",
       "bio": "Nobel physicist celebrating curiosity, uncertainty, and the deeper beauty of knowing how a flower works.",
@@ -86,6 +97,7 @@
     },
     {
       "id": "robert-anton-wilson",
+      "language": "en",
       "name": "Robert Anton Wilson",
       "tradition": "Epistemological Play",
       "bio": "Philosopher of 'Maybe Logic' and reality tunnels — playful skepticism toward dogma and certainty.",
@@ -93,6 +105,7 @@
     },
     {
       "id": "joseph-campbell",
+      "language": "en",
       "name": "Joseph Campbell",
       "tradition": "Mythology / Wonder",
       "bio": "Mythologist (The Power of Myth) on symbolism, wonder, and feeling the rapture of being alive.",
@@ -100,6 +113,7 @@
     },
     {
       "id": "tara-brach",
+      "language": "en",
       "name": "Tara Brach",
       "tradition": "Insight / Mindfulness",
       "bio": "Clinical psychologist and Insight Meditation teacher known for RAIN and radical acceptance.",
@@ -107,6 +121,7 @@
     },
     {
       "id": "joseph-goldstein",
+      "language": "en",
       "name": "Joseph Goldstein",
       "tradition": "Vipassana / Insight",
       "bio": "Co-founder of Insight Meditation Society. Precision Vipassana and calm, analytical mindfulness instructions.",
@@ -114,6 +129,7 @@
     },
     {
       "id": "andrew-huberman",
+      "language": "en",
       "name": "Andrew Huberman",
       "tradition": "Neuroscience / NSDR",
       "bio": "Stanford neuroscientist sharing Non-Sleep Deep Rest (NSDR) protocols for autonomic reset, focus recovery, and sleep.",
@@ -121,6 +137,7 @@
     },
     {
       "id": "loch-kelly",
+      "language": "en",
       "name": "Loch Kelly",
       "tradition": "Effortless Mindfulness / Non-Dual",
       "bio": "Meditation teacher and psychotherapist specializing in brief 'glimpse' practices that shift directly into awake awareness.",
@@ -128,6 +145,7 @@
     },
     {
       "id": "douglas-hofstadter",
+      "language": "en",
       "name": "Douglas Hofstadter",
       "tradition": "Cognitive Science / Strange Loops",
       "bio": "Cognitive scientist (Gödel, Escher, Bach; I Am a Strange Loop) on self-reference, consciousness, and analogy.",
@@ -135,13 +153,15 @@
     },
     {
       "id": "jorge-luis-borges",
+      "language": "es",
       "name": "Jorge Luis Borges",
       "tradition": "Literature / Infinity",
       "bio": "Master of labyrinths, mirrors, time, dreams, and quiet philosophical awe.",
-      "count": 2
+      "count": 4
     },
     {
       "id": "zhuangzi",
+      "language": "en",
       "name": "Zhuangzi",
       "tradition": "Playful Taoism",
       "bio": "Ancient master of paradox, butterfly dreams, useless trees, and the futility of excessive seriousness.",
@@ -149,6 +169,7 @@
     },
     {
       "id": "duncan-trussell",
+      "language": "en",
       "name": "Duncan Trussell",
       "tradition": "Contemplative Comedy",
       "bio": "Comedian and creator of The Midnight Gospel blending absurdity, meditation, and existential warmth.",
@@ -156,6 +177,7 @@
     },
     {
       "id": "jon-kabat-zinn",
+      "language": "en",
       "name": "Jon Kabat-Zinn",
       "tradition": "Secular MBSR",
       "bio": "Founder of Mindfulness-Based Stress Reduction (MBSR). Grounded, clinical-grade body scans and breath awareness.",
@@ -163,6 +185,7 @@
     },
     {
       "id": "jack-kornfield",
+      "language": "en",
       "name": "Jack Kornfield",
       "tradition": "Vipassana / Compassion",
       "bio": "Co-founder of Spirit Rock and IMS. Story-rich Insight meditation, loving-kindness, and embodied presence.",
@@ -170,6 +193,7 @@
     },
     {
       "id": "thich-nhat-hanh",
+      "language": "en",
       "name": "Thich Nhat Hanh",
       "tradition": "Engaged Zen / Plum Village",
       "bio": "Zen master and founder of Plum Village. Simple, poetic guidance on breathing, walking, and resting in the present moment.",
@@ -177,6 +201,7 @@
     },
     {
       "id": "diana-winston",
+      "language": "en",
       "name": "Diana Winston",
       "tradition": "Secular Mindfulness / UCLA",
       "bio": "Director of Mindfulness Education at UCLA MARC. Crisp, research-backed 3 to 19 minute sits.",
@@ -184,6 +209,7 @@
     },
     {
       "id": "gil-fronsdal",
+      "language": "en",
       "name": "Gil Fronsdal",
       "tradition": "Insight / AudioDharma",
       "bio": "Guiding teacher of Insight Meditation Center. Unpretentious, crystal-clear Vipassana and breath guidance.",
@@ -191,6 +217,7 @@
     },
     {
       "id": "sharon-salzberg",
+      "language": "en",
       "name": "Sharon Salzberg",
       "tradition": "Metta / Insight",
       "bio": "Co-founder of IMS and foremost teacher of loving-kindness (metta) and concentration practice.",
@@ -198,6 +225,7 @@
     },
     {
       "id": "rupert-spira",
+      "language": "en",
       "name": "Rupert Spira",
       "tradition": "Advaita / Direct Path",
       "bio": "Non-dual teacher offering calm, lucid self-inquiry into the nature of awareness itself.",
@@ -205,6 +233,7 @@
     },
     {
       "id": "adyashanti",
+      "language": "en",
       "name": "Adyashanti",
       "tradition": "Zen / Non-Dual",
       "bio": "Zen-rooted non-dual teacher known for unhurried, direct silent awareness sessions.",
@@ -212,6 +241,7 @@
     },
     {
       "id": "shinzen-young",
+      "language": "en",
       "name": "Shinzen Young",
       "tradition": "Unified Mindfulness",
       "bio": "Neuroscience collaborator and creator of See Hear Feel and Do Nothing meditation.",
@@ -219,6 +249,7 @@
     },
     {
       "id": "henry-shukman",
+      "language": "en",
       "name": "Henry Shukman",
       "tradition": "Zen / Original Love",
       "bio": "Zen master (Mountain Cloud Zen Center, Waking Up contributor). Accessible koan and open-awareness guidance.",
@@ -226,6 +257,7 @@
     },
     {
       "id": "thanissaro-bhikkhu",
+      "language": "en",
       "name": "Thanissaro Bhikkhu",
       "tradition": "Thai Forest / Dhammatalks",
       "bio": "Abbot of Metta Forest Monastery. Sharp, concentrated breath meditation and concise 3–5 minute dharma talks.",
@@ -233,6 +265,7 @@
     },
     {
       "id": "kelly-boys",
+      "language": "en",
       "name": "Kelly Boys",
       "tradition": "NSDR / Yoga Nidra",
       "bio": "Waking Up contributor and mindfulness teacher specializing in NSDR and restorative awareness.",
@@ -240,6 +273,7 @@
     },
     {
       "id": "mingyur-rinpoche",
+      "language": "en",
       "name": "Yongey Mingyur Rinpoche",
       "tradition": "Tibetan / Open Awareness",
       "bio": "Tibetan meditation master who collaborated with neuroscientists at UW-Madison. Lighthearted, precise awareness training.",
@@ -247,6 +281,7 @@
     },
     {
       "id": "pema-chodron",
+      "language": "en",
       "name": "Pema Chödrön",
       "tradition": "Tibetan / Shambhala",
       "bio": "Teacher of Tonglen, compassion, and staying grounded in uncertainty.",
@@ -254,6 +289,7 @@
     },
     {
       "id": "jiddu-krishnamurti",
+      "language": "en",
       "name": "Jiddu Krishnamurti",
       "tradition": "Inquiry / Philosophy",
       "bio": "Philosopher of choiceless awareness, radical observation, and freedom from psychological conditioning.",
@@ -261,6 +297,7 @@
     },
     {
       "id": "eckhart-tolle",
+      "language": "en",
       "name": "Eckhart Tolle",
       "tradition": "Presence / Stillness",
       "bio": "Author of The Power of Now. Slow, spacious pointers into silence and inner-body awareness.",
@@ -268,6 +305,7 @@
     },
     {
       "id": "mooji",
+      "language": "en",
       "name": "Mooji",
       "tradition": "Advaita / Self-Inquiry",
       "bio": "Direct self-inquiry invitations in the lineage of Ramana Maharshi and Papaji.",
@@ -275,6 +313,7 @@
     },
     {
       "id": "dan-harris",
+      "language": "en",
       "name": "Dan Harris",
       "tradition": "Secular / Ten Percent Happier",
       "bio": "Journalist and meditation skeptic-turned-advocate sharing practical, zero-fluff resets.",
@@ -282,6 +321,7 @@
     },
     {
       "id": "naval-ravikant",
+      "language": "en",
       "name": "Naval Ravikant",
       "tradition": "Secular / Choiceless Awareness",
       "bio": "Entrepreneur and thinker distilling 'the art of doing nothing' and observing thoughts without judgment.",
@@ -289,6 +329,7 @@
     },
     {
       "id": "andrea-fella",
+      "language": "en",
       "name": "Andrea Fella",
       "tradition": "Insight / AudioDharma",
       "bio": "Insight Meditation Center teacher known for receptive awareness and steady, unhurried breath guidance.",
@@ -296,6 +337,7 @@
     },
     {
       "id": "ajahn-sucitto",
+      "language": "en",
       "name": "Ajahn Sucitto",
       "tradition": "Thai Forest / Theravada",
       "bio": "Senior monk in the Ajahn Chah lineage. Embodied grounding, breathing, and steady presence.",
@@ -303,6 +345,7 @@
     },
     {
       "id": "guy-armstrong",
+      "language": "en",
       "name": "Guy Armstrong",
       "tradition": "Vipassana / Insight",
       "bio": "Longtime Insight Meditation teacher focusing on emptiness, equanimity, and clear seeing.",
@@ -310,6 +353,7 @@
     },
     {
       "id": "jeff-warren",
+      "language": "en",
       "name": "Jeff Warren",
       "tradition": "Secular / Playful Mindfulness",
       "bio": "Author and meditation teacher known for humor, honesty, and effortless 'Do Nothing' practice.",
@@ -317,9 +361,162 @@
     },
     {
       "id": "ajahn-sundara",
+      "language": "en",
       "name": "Ajahn Sundara",
       "tradition": "Thai Forest / Theravada",
       "bio": "Senior Buddhist nun in the Ajahn Chah lineage offering calm, spacious presence and listening.",
+      "count": 1
+    },
+    {
+      "id": "gonzalo-brito",
+      "language": "es",
+      "name": "Gonzalo Brito",
+      "tradition": "Mindfulness / Compassion",
+      "bio": "Psychologist and meditation teacher who records guided practices on compassion, forgiveness, and attention to the breath.",
+      "count": 6
+    },
+    {
+      "id": "andrea-castillo",
+      "language": "es",
+      "name": "Andrea Castillo",
+      "tradition": "Insight / IMC",
+      "bio": "A former musicologist, Castillo teaches Insight meditation in Spanish at the Insight Meditation Center.",
+      "count": 4
+    },
+    {
+      "id": "enrique-martinez-lozano",
+      "language": "es",
+      "name": "Enrique Martínez Lozano",
+      "tradition": "Contemplation / Non-Duality",
+      "bio": "Writer and retreat teacher whose exercises explore the difference between what we notice and the awareness that notices it.",
+      "count": 5
+    },
+    {
+      "id": "guillermo-myro",
+      "language": "es",
+      "name": "Guillermo Myro",
+      "tradition": "Mindfulness / MBSR",
+      "bio": "Psychologist who leads body scans, seated practice, and loving-kindness exercises at Experiencing Mindfulness.",
+      "count": 4
+    },
+    {
+      "id": "dharmakirti-zuazquita",
+      "language": "es",
+      "name": "Dharmakirti Zuazquita",
+      "tradition": "Breathworks / Compassion",
+      "bio": "Mindfulness teacher who writes and voices short practices for respiraVida Breathworks.",
+      "count": 2
+    },
+    {
+      "id": "mariana-ampudia",
+      "language": "es",
+      "name": "Mariana Ampudia",
+      "tradition": "Mindfulness / Listening",
+      "bio": "Meditation teacher whose Spanish-language listening practice is part of the UC San Diego Center for Mindfulness audio library.",
+      "count": 1
+    },
+    {
+      "id": "zayda-vallejo",
+      "language": "es",
+      "name": "Zayda Vallejo",
+      "tradition": "Mindfulness / MBSR",
+      "bio": "Mindfulness teacher whose Spanish recordings for UC San Diego include body scans, seated meditations, and loving-kindness practice.",
+      "count": 3
+    },
+    {
+      "id": "david-lorey",
+      "language": "es",
+      "name": "David Lorey",
+      "tradition": "Insight / IMC",
+      "bio": "Insight Meditation Center teacher who leads retreats in Spanish with Andrea Castillo.",
+      "count": 3
+    },
+    {
+      "id": "pablo-dors",
+      "language": "es",
+      "name": "Pablo d’Ors",
+      "tradition": "Christian Contemplation",
+      "bio": "Spanish priest and author of Biografía del silencio. He writes and speaks about listening and the discipline of sitting in silence.",
+      "count": 3
+    },
+    {
+      "id": "monica-cavalle",
+      "language": "es",
+      "name": "Mónica Cavallé",
+      "tradition": "Philosophical Inquiry",
+      "bio": "Spanish philosopher who teaches filosofía sapiencial, the practice of examining how our beliefs shape the way we live.",
+      "count": 2
+    },
+    {
+      "id": "dario-sztajnszrajber",
+      "language": "es",
+      "name": "Darío Sztajnszrajber",
+      "tradition": "Philosophy",
+      "bio": "Argentine philosophy teacher and presenter of Mentira la verdad on Canal Encuentro. His talks begin with everyday questions about knowledge and choice.",
+      "count": 1
+    },
+    {
+      "id": "claudio-naranjo",
+      "language": "es",
+      "name": "Claudio Naranjo",
+      "tradition": "Contemplation / Psychology",
+      "bio": "Chilean psychiatrist and meditation teacher. His foundation preserves recordings of his talks and guided practice.",
+      "count": 2
+    },
+    {
+      "id": "vicente-simon",
+      "language": "es",
+      "name": "Vicente Simón",
+      "tradition": "Mindfulness / Compassion",
+      "bio": "Psychiatrist and professor of psychobiology at the University of Valencia. His recorded practices explore attention, thought, and compassion.",
+      "count": 1
+    },
+    {
+      "id": "javier-garcia-campayo",
+      "language": "es",
+      "name": "Javier García Campayo",
+      "tradition": "Secular Mindfulness",
+      "bio": "Psychiatrist and director of the mindfulness master’s program at the University of Zaragoza.",
+      "count": 1
+    },
+    {
+      "id": "gerardo-abboud",
+      "language": "es",
+      "name": "Gerardo Abboud",
+      "tradition": "Tibetan Buddhism",
+      "bio": "Argentine Buddhist teacher at Khamgar Dongyuling and a Spanish interpreter for the Dalai Lama.",
+      "count": 1
+    },
+    {
+      "id": "ramiro-calle",
+      "language": "es",
+      "name": "Ramiro Calle",
+      "tradition": "Yoga / Meditation",
+      "bio": "Yoga teacher and founder of the Shadak center in Madrid. His teaching includes concentration and loving-kindness practice.",
+      "count": 1
+    },
+    {
+      "id": "miriam-omnyrium",
+      "language": "es",
+      "name": "Miriam (Omnyrium)",
+      "tradition": "Yoga Nidra",
+      "bio": "Yoga teacher who records Spanish yoga nidra sessions for La Isla del Yoga under the name Omnyrium.",
+      "count": 1
+    },
+    {
+      "id": "xuan-lan",
+      "language": "es",
+      "name": "Xuan Lan",
+      "tradition": "Yoga / Breath",
+      "bio": "Yoga teacher and author who teaches breathing, movement, and seated meditation in Spanish.",
+      "count": 2
+    },
+    {
+      "id": "yolanda-calvo",
+      "language": "es",
+      "name": "Yolanda Calvo",
+      "tradition": "Mindfulness",
+      "bio": "Psychologist who records brief practices for quiet attention and longer walking meditations outdoors.",
       "count": 1
     }
   ],
@@ -332,6 +529,15 @@
       "filter": {
         "minDur": 150,
         "maxDur": 430
+      }
+    },
+    {
+      "id": "en-espanol",
+      "kicker": "Spanish",
+      "title": "En español",
+      "subtitle": "Guided sits, quiet inquiry, and talks in Spanish.",
+      "filter": {
+        "language": "es"
       }
     },
     {
@@ -446,6 +652,7 @@
       "title": "Two Reasons to Meditate",
       "speaker": "Sam Harris",
       "speakerId": "sam-harris",
+      "language": "en",
       "tradition": "Secular Non-Dual / Waking Up",
       "practice": "talk",
       "moods": [
@@ -473,6 +680,7 @@
       "title": "Meditation in an Emergency",
       "speaker": "Sam Harris",
       "speakerId": "sam-harris",
+      "language": "en",
       "tradition": "Secular Non-Dual / Waking Up",
       "practice": "talk",
       "moods": [
@@ -500,6 +708,7 @@
       "title": "The Story of the Chinese Farmer",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "talk",
       "moods": [
@@ -527,6 +736,7 @@
       "title": "Thinking Too Much",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "talk",
       "moods": [
@@ -554,6 +764,7 @@
       "title": "A Spontaneous Life",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "talk",
       "moods": [
@@ -581,6 +792,7 @@
       "title": "The Silence of Sounds",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "non-dual",
       "moods": [
@@ -608,6 +820,7 @@
       "title": "Trust",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "talk",
       "moods": [
@@ -635,6 +848,7 @@
       "title": "The Beginning of the Ending of Thoughts",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "non-dual",
       "moods": [
@@ -662,6 +876,7 @@
       "title": "Meditation (Eastern Wisdom)",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "talk",
       "moods": [
@@ -689,6 +904,7 @@
       "title": "No \"Me\", No Problem",
       "speaker": "Anthony de Mello",
       "speakerId": "anthony-de-mello",
+      "language": "en",
       "tradition": "Jesuit / Non-Dual Humor",
       "practice": "wonder",
       "moods": [
@@ -718,6 +934,7 @@
       "title": "Stop Fixing Yourself",
       "speaker": "Anthony de Mello",
       "speakerId": "anthony-de-mello",
+      "language": "en",
       "tradition": "Jesuit / Non-Dual Humor",
       "practice": "wonder",
       "moods": [
@@ -747,6 +964,7 @@
       "title": "Working with the Emotional Body",
       "speaker": "Rob Burbea",
       "speakerId": "rob-burbea",
+      "language": "en",
       "tradition": "Insight / Emptiness",
       "practice": "body-scan",
       "moods": [
@@ -774,6 +992,7 @@
       "title": "Breath, Space, Emptiness & Pīti",
       "speaker": "Rob Burbea",
       "speakerId": "rob-burbea",
+      "language": "en",
       "tradition": "Insight / Imaginal",
       "practice": "breath",
       "moods": [
@@ -803,6 +1022,7 @@
       "title": "Path of the Imaginal: Guided Meditation",
       "speaker": "Rob Burbea",
       "speakerId": "rob-burbea",
+      "language": "en",
       "tradition": "Insight / Imaginal",
       "practice": "guided",
       "moods": [
@@ -832,6 +1052,7 @@
       "title": "Metta Practice and Piti (Practising the Jhānas)",
       "speaker": "Rob Burbea",
       "speakerId": "rob-burbea",
+      "language": "en",
       "tradition": "Insight / Jhana",
       "practice": "metta",
       "moods": [
@@ -859,6 +1080,7 @@
       "title": "The Play of Appearances (Guided Meditation)",
       "speaker": "Rob Burbea",
       "speakerId": "rob-burbea",
+      "language": "en",
       "tradition": "Insight / Imaginal",
       "practice": "non-dual",
       "moods": [
@@ -888,6 +1110,7 @@
       "title": "The View of Dzogchen: Freedom as Birthright",
       "speaker": "James Low",
       "speakerId": "james-low",
+      "language": "en",
       "tradition": "Dzogchen / Tibetan",
       "practice": "non-dual",
       "moods": [
@@ -916,6 +1139,7 @@
       "title": "The Thinking Mind",
       "speaker": "Ram Dass",
       "speakerId": "ram-dass",
+      "language": "en",
       "tradition": "Bhakti / Contemplative",
       "practice": "talk",
       "moods": [
@@ -943,6 +1167,7 @@
       "title": "Alien Love: Novelty & Radical Strangeness",
       "speaker": "Terence McKenna",
       "speakerId": "terence-mckenna",
+      "language": "en",
       "tradition": "Psychedelic Philosophy / Wonder",
       "practice": "wonder",
       "moods": [
@@ -971,6 +1196,7 @@
       "title": "Kindness, Humor & Letting Go (Guided Sit)",
       "speaker": "Ajahn Brahm",
       "speakerId": "ajahn-brahm",
+      "language": "en",
       "tradition": "Thai Forest / Theravada",
       "practice": "guided",
       "moods": [
@@ -1000,6 +1226,7 @@
       "title": "Mystical Experiences Across Myth",
       "speaker": "Joseph Campbell",
       "speakerId": "joseph-campbell",
+      "language": "en",
       "tradition": "Comparative Mythology",
       "practice": "wonder",
       "moods": [
@@ -1028,6 +1255,7 @@
       "title": "Gathering and Arriving in Presence",
       "speaker": "Tara Brach",
       "speakerId": "tara-brach",
+      "language": "en",
       "tradition": "Insight / Compassion",
       "practice": "reset",
       "moods": [
@@ -1055,6 +1283,7 @@
       "title": "Letting Go: Nine Magic Breaths",
       "speaker": "Tara Brach",
       "speakerId": "tara-brach",
+      "language": "en",
       "tradition": "Insight / Compassion",
       "practice": "breath",
       "moods": [
@@ -1082,6 +1311,7 @@
       "title": "Relieving Anxiety and Getting to Sleep",
       "speaker": "Tara Brach",
       "speakerId": "tara-brach",
+      "language": "en",
       "tradition": "Insight / Compassion",
       "practice": "sleep-nsdr",
       "moods": [
@@ -1109,6 +1339,7 @@
       "title": "RAIN of Compassion",
       "speaker": "Tara Brach",
       "speakerId": "tara-brach",
+      "language": "en",
       "tradition": "Insight / Compassion",
       "practice": "metta",
       "moods": [
@@ -1136,6 +1367,7 @@
       "title": "Metta Meditation",
       "speaker": "Joseph Goldstein",
       "speakerId": "joseph-goldstein",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "metta",
       "moods": [
@@ -1163,6 +1395,7 @@
       "title": "Busy Life, No-Self (Guided Meditation)",
       "speaker": "Joseph Goldstein",
       "speakerId": "joseph-goldstein",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "non-dual",
       "moods": [
@@ -1190,6 +1423,7 @@
       "title": "A Mindful Glimpse for Awakening",
       "speaker": "Loch Kelly",
       "speakerId": "loch-kelly",
+      "language": "en",
       "tradition": "Effortless Mindfulness / Non-Dual",
       "practice": "non-dual",
       "moods": [
@@ -1213,10 +1447,39 @@
       "verifiedAt": "2026-11-30"
     },
     {
+      "id": "jorge-luis-borges-poemas",
+      "title": "Poemas, 1923–1958",
+      "speaker": "Jorge Luis Borges",
+      "speakerId": "jorge-luis-borges",
+      "language": "es",
+      "tradition": "Literature / Infinity",
+      "practice": "wonder",
+      "moods": [
+        "poetry",
+        "wonder",
+        "reflection"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Library of Congress, Hispanic Division",
+      "sourceUrl": "https://www.loc.gov/item/2015563151/",
+      "videoId": null,
+      "audioUrl": "https://tile.loc.gov/storage-services/service/gdc/gdcahlot/gdcahlot-2009276/JorgeLuisBorges.mp3",
+      "thumbnail": null,
+      "durationSec": 2243,
+      "sourceDurationSec": 2243,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Borges reads his poems in Buenos Aires in 1958, including “Límites”, “El Golem”, and “La noche cíclica”.",
+      "guidanceLevel": "contemplation",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
       "id": "jack-kornfield-waves-of-experience",
       "title": "Waves of Experience Meditation",
       "speaker": "Jack Kornfield",
       "speakerId": "jack-kornfield",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "guided",
       "moods": [
@@ -1244,6 +1507,7 @@
       "title": "Guided Meditation with Sound",
       "speaker": "Jack Kornfield",
       "speakerId": "jack-kornfield",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "guided",
       "moods": [
@@ -1271,6 +1535,7 @@
       "title": "Breathing In, Breathing Out",
       "speaker": "Thich Nhat Hanh",
       "speakerId": "thich-nhat-hanh",
+      "language": "en",
       "tradition": "Plum Village Zen",
       "practice": "breath",
       "moods": [
@@ -1298,6 +1563,7 @@
       "title": "Listening to the Bell",
       "speaker": "Thich Nhat Hanh",
       "speakerId": "thich-nhat-hanh",
+      "language": "en",
       "tradition": "Plum Village Zen",
       "practice": "guided",
       "moods": [
@@ -1325,6 +1591,7 @@
       "title": "The Gift of Nonfear",
       "speaker": "Thich Nhat Hanh",
       "speakerId": "thich-nhat-hanh",
+      "language": "en",
       "tradition": "Plum Village Zen",
       "practice": "talk",
       "moods": [
@@ -1352,6 +1619,7 @@
       "title": "Short Body Scan",
       "speaker": "Diana Winston",
       "speakerId": "diana-winston",
+      "language": "en",
       "tradition": "Secular Mindfulness",
       "practice": "body-scan",
       "moods": [
@@ -1379,6 +1647,7 @@
       "title": "Body and Sound Meditation",
       "speaker": "Diana Winston",
       "speakerId": "diana-winston",
+      "language": "en",
       "tradition": "Secular Mindfulness",
       "practice": "guided",
       "moods": [
@@ -1406,6 +1675,7 @@
       "title": "Breathing Meditation",
       "speaker": "Diana Winston",
       "speakerId": "diana-winston",
+      "language": "en",
       "tradition": "Secular Mindfulness",
       "practice": "breath",
       "moods": [
@@ -1433,6 +1703,7 @@
       "title": "Working with Difficulties",
       "speaker": "Diana Winston",
       "speakerId": "diana-winston",
+      "language": "en",
       "tradition": "Secular Mindfulness",
       "practice": "guided",
       "moods": [
@@ -1460,6 +1731,7 @@
       "title": "Loving-Kindness Meditation",
       "speaker": "Diana Winston",
       "speakerId": "diana-winston",
+      "language": "en",
       "tradition": "Secular Mindfulness",
       "practice": "metta",
       "moods": [
@@ -1487,6 +1759,7 @@
       "title": "Breath, Sound, Body Meditation",
       "speaker": "Diana Winston",
       "speakerId": "diana-winston",
+      "language": "en",
       "tradition": "Secular Mindfulness",
       "practice": "guided",
       "moods": [
@@ -1514,6 +1787,7 @@
       "title": "Body Scan for Sleep",
       "speaker": "Diana Winston",
       "speakerId": "diana-winston",
+      "language": "en",
       "tradition": "Secular Mindfulness",
       "practice": "sleep-nsdr",
       "moods": [
@@ -1541,6 +1815,7 @@
       "title": "Complete Meditation Instructions",
       "speaker": "Diana Winston",
       "speakerId": "diana-winston",
+      "language": "en",
       "tradition": "Secular Mindfulness",
       "practice": "guided",
       "moods": [
@@ -1568,6 +1843,7 @@
       "title": "Being the Trunk, Not the Leaves",
       "speaker": "Gil Fronsdal",
       "speakerId": "gil-fronsdal",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "talk",
       "moods": [
@@ -1595,6 +1871,7 @@
       "title": "Short Guided Meditation",
       "speaker": "Gil Fronsdal",
       "speakerId": "gil-fronsdal",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "guided",
       "moods": [
@@ -1622,6 +1899,7 @@
       "title": "Guided Meditation on the Breath",
       "speaker": "Gil Fronsdal",
       "speakerId": "gil-fronsdal",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "breath",
       "moods": [
@@ -1649,6 +1927,7 @@
       "title": "Guided Body Scan",
       "speaker": "Gil Fronsdal",
       "speakerId": "gil-fronsdal",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "body-scan",
       "moods": [
@@ -1676,6 +1955,7 @@
       "title": "The Balance of Relaxation and Energy",
       "speaker": "Sharon Salzberg",
       "speakerId": "sharon-salzberg",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "guided",
       "moods": [
@@ -1703,6 +1983,7 @@
       "title": "Guided Loving-Kindness Practice",
       "speaker": "Sharon Salzberg",
       "speakerId": "sharon-salzberg",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "metta",
       "moods": [
@@ -1730,6 +2011,7 @@
       "title": "Breath as Teacher",
       "speaker": "Thanissaro Bhikkhu",
       "speakerId": "thanissaro-bhikkhu",
+      "language": "en",
       "tradition": "Thai Forest Theravada",
       "practice": "breath",
       "moods": [
@@ -1757,6 +2039,7 @@
       "title": "Quiet and at Ease",
       "speaker": "Thanissaro Bhikkhu",
       "speakerId": "thanissaro-bhikkhu",
+      "language": "en",
       "tradition": "Thai Forest Theravada",
       "practice": "reset",
       "moods": [
@@ -1784,6 +2067,7 @@
       "title": "Guided Metta Meditation",
       "speaker": "Thanissaro Bhikkhu",
       "speakerId": "thanissaro-bhikkhu",
+      "language": "en",
       "tradition": "Thai Forest Theravada",
       "practice": "metta",
       "moods": [
@@ -1811,6 +2095,7 @@
       "title": "Refuge Inside",
       "speaker": "Thanissaro Bhikkhu",
       "speakerId": "thanissaro-bhikkhu",
+      "language": "en",
       "tradition": "Thai Forest Theravada",
       "practice": "talk",
       "moods": [
@@ -1838,6 +2123,7 @@
       "title": "Guided Breath Meditation (Quick Version)",
       "speaker": "Thanissaro Bhikkhu",
       "speakerId": "thanissaro-bhikkhu",
+      "language": "en",
       "tradition": "Thai Forest Theravada",
       "practice": "breath",
       "moods": [
@@ -1865,6 +2151,7 @@
       "title": "The Transformation of Man (Introduction)",
       "speaker": "Jiddu Krishnamurti",
       "speakerId": "jiddu-krishnamurti",
+      "language": "en",
       "tradition": "Non-Dual Inquiry",
       "practice": "talk",
       "moods": [
@@ -1892,6 +2179,7 @@
       "title": "Thought and Time Are the Cause of Fear",
       "speaker": "Jiddu Krishnamurti",
       "speakerId": "jiddu-krishnamurti",
+      "language": "en",
       "tradition": "Non-Dual Inquiry",
       "practice": "talk",
       "moods": [
@@ -1919,6 +2207,7 @@
       "title": "Noticing Awareness Returning",
       "speaker": "Andrea Fella",
       "speakerId": "andrea-fella",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "non-dual",
       "moods": [
@@ -1946,6 +2235,7 @@
       "title": "Simplicity and Trust",
       "speaker": "Andrea Fella",
       "speakerId": "andrea-fella",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "non-dual",
       "moods": [
@@ -1973,6 +2263,7 @@
       "title": "Reflections on Attitude in Practice",
       "speaker": "Andrea Fella",
       "speakerId": "andrea-fella",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "talk",
       "moods": [
@@ -2000,6 +2291,7 @@
       "title": "Guided Standing Meditation",
       "speaker": "Ajahn Sucitto",
       "speakerId": "ajahn-sucitto",
+      "language": "en",
       "tradition": "Thai Forest Theravada",
       "practice": "body-scan",
       "moods": [
@@ -2027,6 +2319,7 @@
       "title": "Walking Meditation",
       "speaker": "Ajahn Sucitto",
       "speakerId": "ajahn-sucitto",
+      "language": "en",
       "tradition": "Thai Forest Theravada",
       "practice": "walking",
       "moods": [
@@ -2054,6 +2347,7 @@
       "title": "The Gift of Ground",
       "speaker": "Ajahn Sucitto",
       "speakerId": "ajahn-sucitto",
+      "language": "en",
       "tradition": "Thai Forest Theravada",
       "practice": "body-scan",
       "moods": [
@@ -2081,6 +2375,7 @@
       "title": "Setting Intention for Practice",
       "speaker": "Guy Armstrong",
       "speakerId": "guy-armstrong",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "reset",
       "moods": [
@@ -2108,6 +2403,7 @@
       "title": "Do Nothing Meditation",
       "speaker": "Jeff Warren",
       "speakerId": "jeff-warren",
+      "language": "en",
       "tradition": "Pragmatic Dharma / Non-Dual",
       "practice": "non-dual",
       "moods": [
@@ -2135,6 +2431,7 @@
       "title": "Guided Meditation on Settling",
       "speaker": "Ajahn Sundara",
       "speakerId": "ajahn-sundara",
+      "language": "en",
       "tradition": "Thai Forest Theravada",
       "practice": "guided",
       "moods": [
@@ -2158,10 +2455,789 @@
       "verifiedAt": "2026-11-30"
     },
     {
+      "id": "gonzalo-brito-pausa-consciente",
+      "title": "Pausa consciente",
+      "speaker": "Gonzalo Brito",
+      "speakerId": "gonzalo-brito",
+      "language": "es",
+      "tradition": "Mindfulness / Compassion",
+      "practice": "reset",
+      "moods": [
+        "reset",
+        "presence"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Cultivar la Mente",
+      "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+      "videoId": null,
+      "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2020/06/gonzalo-brito-pausa-consciente-de-5-minutos.mp3",
+      "thumbnail": null,
+      "durationSec": 322,
+      "sourceDurationSec": 322,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Brito guides a short pause between activities.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "gonzalo-brito-practica-breve-de-autocompasion",
+      "title": "Práctica breve de autocompasión",
+      "speaker": "Gonzalo Brito",
+      "speakerId": "gonzalo-brito",
+      "language": "es",
+      "tradition": "Mindfulness / Compassion",
+      "practice": "metta",
+      "moods": [
+        "kindness",
+        "reflection"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Cultivar la Mente",
+      "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+      "videoId": null,
+      "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2020/04/Pr%C3%A1ctica-breve-de-autocompasi%C3%B3n.mp3",
+      "thumbnail": null,
+      "durationSec": 571,
+      "sourceDurationSec": 571,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Bring a difficult moment to mind and practice meeting yourself with kindness.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "gonzalo-brito-atencion-plena-a-la-respiracion",
+      "title": "Atención plena a la respiración",
+      "speaker": "Gonzalo Brito",
+      "speakerId": "gonzalo-brito",
+      "language": "es",
+      "tradition": "Mindfulness / Compassion",
+      "practice": "breath",
+      "moods": [
+        "breath",
+        "focus"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Cultivar la Mente",
+      "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+      "videoId": null,
+      "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2016/06/Atenci%C3%B3n-plena-a-la-respiraci%C3%B3n-de-10-minutos.mp3",
+      "thumbnail": null,
+      "durationSec": 600,
+      "sourceDurationSec": 600,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A seated practice with the breath as the object of attention.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "gonzalo-brito-meditacion-para-cultivar-el-perdon",
+      "title": "Meditación para cultivar el perdón",
+      "speaker": "Gonzalo Brito",
+      "speakerId": "gonzalo-brito",
+      "language": "es",
+      "tradition": "Mindfulness / Compassion",
+      "practice": "metta",
+      "moods": [
+        "kindness",
+        "reflection"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Cultivar la Mente",
+      "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+      "videoId": null,
+      "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2015/12/Meditaci%C3%B3n-para-cultivar-el-perd%C3%B3n.mp3",
+      "thumbnail": null,
+      "durationSec": 1250,
+      "sourceDurationSec": 1250,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A guided sit on what it feels like to offer forgiveness.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "gonzalo-brito-calidez-y-espaciosidad",
+      "title": "Calidez y espaciosidad",
+      "speaker": "Gonzalo Brito",
+      "speakerId": "gonzalo-brito",
+      "language": "es",
+      "tradition": "Mindfulness / Compassion",
+      "practice": "non-dual",
+      "moods": [
+        "inquiry",
+        "presence"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Cultivar la Mente",
+      "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+      "videoId": null,
+      "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2025/03/Calidez-y-Espaciosidad-conciencia-de-la-conciencia.mp3",
+      "thumbnail": null,
+      "durationSec": 2339,
+      "sourceDurationSec": 2339,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Brito invites attention to awareness itself, with an emphasis on warmth.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "gonzalo-brito-interdependencia-y-gratitud",
+      "title": "Interdependencia y gratitud",
+      "speaker": "Gonzalo Brito",
+      "speakerId": "gonzalo-brito",
+      "language": "es",
+      "tradition": "Mindfulness / Compassion",
+      "practice": "guided",
+      "moods": [
+        "presence"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Cultivar la Mente",
+      "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+      "videoId": null,
+      "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2020/12/Interdependencia-y-Gratitud-La-Cigarra.mp3",
+      "thumbnail": null,
+      "durationSec": 2461,
+      "sourceDurationSec": 2461,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A guided contemplation of the lives and circumstances that sustain us.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "andrea-castillo-metta-para-una-persona-neutral",
+      "title": "Metta para una persona neutral",
+      "speaker": "Andrea Castillo",
+      "speakerId": "andrea-castillo",
+      "language": "es",
+      "tradition": "Insight / IMC",
+      "practice": "metta",
+      "moods": [
+        "kindness",
+        "reflection"
+      ],
+      "sourceType": "audio",
+      "sourceName": "AudioDharma",
+      "sourceUrl": "https://www.audiodharma.org/talks/25867",
+      "videoId": null,
+      "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25867/20260714-unknown-irc-retreat_talk_7_14_2026_9_25_52_pm.mp3",
+      "thumbnail": null,
+      "durationSec": 1472,
+      "sourceDurationSec": 1472,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Extend goodwill to someone you scarcely notice, then to someone you find difficult.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "andrea-castillo-metta-compasion-y-felicidad-compartida",
+      "title": "Metta, compasión y felicidad compartida",
+      "speaker": "Andrea Castillo",
+      "speakerId": "andrea-castillo",
+      "language": "es",
+      "tradition": "Insight / IMC",
+      "practice": "metta",
+      "moods": [
+        "kindness",
+        "reflection"
+      ],
+      "sourceType": "audio",
+      "sourceName": "AudioDharma",
+      "sourceUrl": "https://www.audiodharma.org/talks/25882",
+      "videoId": null,
+      "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25882/20260716-unknown-irc-retreat_talk_7_16_2026_9_31_18_pm.mp3",
+      "thumbnail": null,
+      "durationSec": 1824,
+      "sourceDurationSec": 1824,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A retreat session on goodwill, compassion, and taking joy in another person’s happiness.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "andrea-castillo-la-condicionalidad",
+      "title": "La condicionalidad",
+      "speaker": "Andrea Castillo",
+      "speakerId": "andrea-castillo",
+      "language": "es",
+      "tradition": "Insight / IMC",
+      "practice": "talk",
+      "moods": [
+        "reflection",
+        "perspective"
+      ],
+      "sourceType": "audio",
+      "sourceName": "AudioDharma",
+      "sourceUrl": "https://www.audiodharma.org/talks/26144",
+      "videoId": null,
+      "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/26144/20260822-andrea_castillo-imc-la_condicionalidad.mp3",
+      "thumbnail": null,
+      "durationSec": 2148,
+      "sourceDurationSec": 2148,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Castillo considers how one experience sets the conditions for another.",
+      "guidanceLevel": "talk",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "andrea-castillo-sati-de-la-respiracion",
+      "title": "Sati de la respiración",
+      "speaker": "Andrea Castillo",
+      "speakerId": "andrea-castillo",
+      "language": "es",
+      "tradition": "Insight / IMC",
+      "practice": "breath",
+      "moods": [
+        "breath",
+        "focus"
+      ],
+      "sourceType": "audio",
+      "sourceName": "AudioDharma",
+      "sourceUrl": "https://www.audiodharma.org/talks/25859",
+      "videoId": null,
+      "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25859/20260714-unknown-irc-retreat_talk_7_14_2026_9_17_49_am.mp3",
+      "thumbnail": null,
+      "durationSec": 2812,
+      "sourceDurationSec": 2812,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Morning retreat instructions on mindfulness of breathing.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "enrique-martinez-lozano-despertar-introduccion",
+      "title": "Despertar: introducción",
+      "speaker": "Enrique Martínez Lozano",
+      "speakerId": "enrique-martinez-lozano",
+      "language": "es",
+      "tradition": "Contemplation / Non-Duality",
+      "practice": "talk",
+      "moods": [
+        "reflection",
+        "perspective"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Enrique Martínez Lozano",
+      "sourceUrl": "https://www.enriquemartinezlozano.com/audios-nuevos/",
+      "videoId": null,
+      "audioUrl": "https://dl.dropbox.com/s/mxjmkjianzgxlmt/03.despertar.introduccion.mp3",
+      "thumbnail": null,
+      "durationSec": 320,
+      "sourceDurationSec": 320,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A short introduction to what waking up means in contemplative practice.",
+      "guidanceLevel": "talk",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "enrique-martinez-lozano-rueda-de-la-consciencia-introduccion",
+      "title": "Rueda de la consciencia: introducción",
+      "speaker": "Enrique Martínez Lozano",
+      "speakerId": "enrique-martinez-lozano",
+      "language": "es",
+      "tradition": "Contemplation / Non-Duality",
+      "practice": "talk",
+      "moods": [
+        "reflection",
+        "perspective"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Enrique Martínez Lozano",
+      "sourceUrl": "https://www.enriquemartinezlozano.com/audios-nuevos/",
+      "videoId": null,
+      "audioUrl": "https://dl.dropboxusercontent.com/s/citdxmiwizvausl/05.%20Rueda%20de%20la%20consciencia%20%28Introd%29.MP3",
+      "thumbnail": null,
+      "durationSec": 434,
+      "sourceDurationSec": 434,
+      "startSec": 0,
+      "endSec": null,
+      "description": "An introduction to the wheel of awareness before the guided practice.",
+      "guidanceLevel": "talk",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "enrique-martinez-lozano-practica-integral",
+      "title": "Práctica integral",
+      "speaker": "Enrique Martínez Lozano",
+      "speakerId": "enrique-martinez-lozano",
+      "language": "es",
+      "tradition": "Contemplation / Non-Duality",
+      "practice": "guided",
+      "moods": [
+        "presence"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Enrique Martínez Lozano",
+      "sourceUrl": "https://www.enriquemartinezlozano.com/audios-nuevos/",
+      "videoId": null,
+      "audioUrl": "https://www.dropbox.com/scl/fi/wmvwmvejzlzq5cxks6xwp/02.integral.guia.mp3?rlkey=sljpxlilqjxuwfjgjqo0y3ixo&raw=1",
+      "thumbnail": null,
+      "durationSec": 963,
+      "sourceDurationSec": 963,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A seated practice from Martínez Lozano’s collection of retreat recordings.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "enrique-martinez-lozano-rueda-de-la-consciencia",
+      "title": "Rueda de la consciencia",
+      "speaker": "Enrique Martínez Lozano",
+      "speakerId": "enrique-martinez-lozano",
+      "language": "es",
+      "tradition": "Contemplation / Non-Duality",
+      "practice": "guided",
+      "moods": [
+        "presence"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Enrique Martínez Lozano",
+      "sourceUrl": "https://www.enriquemartinezlozano.com/audios-nuevos/",
+      "videoId": null,
+      "audioUrl": "https://dl.dropboxusercontent.com/s/wom4gscd718b704/06.%20Rueda%20de%20la%20consciencia%20%28Gu%C3%ADa%29.MP3",
+      "thumbnail": null,
+      "durationSec": 1046,
+      "sourceDurationSec": 1046,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Martínez Lozano guides the wheel of awareness exercise.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "enrique-martinez-lozano-despertar",
+      "title": "Despertar",
+      "speaker": "Enrique Martínez Lozano",
+      "speakerId": "enrique-martinez-lozano",
+      "language": "es",
+      "tradition": "Contemplation / Non-Duality",
+      "practice": "non-dual",
+      "moods": [
+        "inquiry",
+        "presence"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Enrique Martínez Lozano",
+      "sourceUrl": "https://www.enriquemartinezlozano.com/audios-nuevos/",
+      "videoId": null,
+      "audioUrl": "https://www.dropbox.com/scl/fi/yin9gershrj2ndk3t065x/04.despertar.guia.mp3?rlkey=618q1nqnkxf5brxu7skta1prv&raw=1",
+      "thumbnail": null,
+      "durationSec": 1392,
+      "sourceDurationSec": 1392,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A guided practice on waking up to present experience.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "guillermo-myro-atencion-a-la-respiracion",
+      "title": "Atención a la respiración",
+      "speaker": "Guillermo Myro",
+      "speakerId": "guillermo-myro",
+      "language": "es",
+      "tradition": "Mindfulness / MBSR",
+      "practice": "breath",
+      "moods": [
+        "breath",
+        "focus"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Experiencing Mindfulness",
+      "sourceUrl": "https://ismindfulness.com/audios/",
+      "videoId": null,
+      "audioUrl": "https://ismindfulness.com/wp-content/uploads/2026/08/Atencion-a-la-respiracion-.mp3",
+      "thumbnail": null,
+      "durationSec": 641,
+      "sourceDurationSec": 641,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Follow the sensations of breathing with Myro’s guidance.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "guillermo-myro-bondad-amorosa-para-un-ser-querido",
+      "title": "Bondad amorosa para un ser querido",
+      "speaker": "Guillermo Myro",
+      "speakerId": "guillermo-myro",
+      "language": "es",
+      "tradition": "Mindfulness / MBSR",
+      "practice": "metta",
+      "moods": [
+        "kindness",
+        "reflection"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Experiencing Mindfulness",
+      "sourceUrl": "https://ismindfulness.com/audios/",
+      "videoId": null,
+      "audioUrl": "https://ismindfulness.com/wp-content/uploads/2026/08/Bondad-amorosa-para-un-ser-querido.mp3",
+      "thumbnail": null,
+      "durationSec": 830,
+      "sourceDurationSec": 830,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Practice wishing someone you love well.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "guillermo-myro-bondad-amorosa-para-uno-mismo",
+      "title": "Bondad amorosa para uno mismo",
+      "speaker": "Guillermo Myro",
+      "speakerId": "guillermo-myro",
+      "language": "es",
+      "tradition": "Mindfulness / MBSR",
+      "practice": "metta",
+      "moods": [
+        "kindness",
+        "reflection"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Experiencing Mindfulness",
+      "sourceUrl": "https://ismindfulness.com/audios/",
+      "videoId": null,
+      "audioUrl": "https://ismindfulness.com/wp-content/uploads/2026/08/Bondad-amorosa-para-uno-mismo.mp3",
+      "thumbnail": null,
+      "durationSec": 1034,
+      "sourceDurationSec": 1034,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Direct the same goodwill you might offer someone else toward yourself.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "guillermo-myro-escaneo-corporal",
+      "title": "Escaneo corporal",
+      "speaker": "Guillermo Myro",
+      "speakerId": "guillermo-myro",
+      "language": "es",
+      "tradition": "Mindfulness / MBSR",
+      "practice": "body-scan",
+      "moods": [
+        "body-scan",
+        "calm"
+      ],
+      "sourceType": "audio",
+      "sourceName": "Experiencing Mindfulness",
+      "sourceUrl": "https://ismindfulness.com/audios/",
+      "videoId": null,
+      "audioUrl": "https://ismindfulness.com/wp-content/uploads/2026/08/01.-BODY-SCAN.mp3",
+      "thumbnail": null,
+      "durationSec": 2572,
+      "sourceDurationSec": 2572,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Myro guides a full-length body scan from his mindfulness-based stress reduction course.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "dharmakirti-zuazquita-tres-minutos-amables",
+      "title": "Tres minutos amables",
+      "speaker": "Dharmakirti Zuazquita",
+      "speakerId": "dharmakirti-zuazquita",
+      "language": "es",
+      "tradition": "Breathworks / Compassion",
+      "practice": "reset",
+      "moods": [
+        "reset",
+        "presence"
+      ],
+      "sourceType": "audio",
+      "sourceName": "respiraVida Breathworks",
+      "sourceUrl": "https://respiravida.info/tres-ma/",
+      "videoId": null,
+      "audioUrl": "https://respiravida.info/wp-content/uploads/2026/08/3ma64.mp3",
+      "thumbnail": null,
+      "durationSec": 180,
+      "sourceDurationSec": 180,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A three-minute pause to notice sensations, feelings, and thoughts with kindness.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "dharmakirti-zuazquita-tres-minutos-de-autocompasion",
+      "title": "Tres minutos de autocompasión",
+      "speaker": "Dharmakirti Zuazquita",
+      "speakerId": "dharmakirti-zuazquita",
+      "language": "es",
+      "tradition": "Breathworks / Compassion",
+      "practice": "metta",
+      "moods": [
+        "kindness",
+        "reflection"
+      ],
+      "sourceType": "audio",
+      "sourceName": "respiraVida Breathworks",
+      "sourceUrl": "https://respiravida.info/3mac/",
+      "videoId": null,
+      "audioUrl": "https://respiravida.info/wp-content/uploads/2026/08/3MAC-Respira-Vida-Breathworks.mp3",
+      "thumbnail": null,
+      "durationSec": 256,
+      "sourceDurationSec": 256,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Zuazquita guides a moment of self-compassion when something feels difficult.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "mariana-ampudia-meditacion-con-sonido",
+      "title": "Meditación con sonido",
+      "speaker": "Mariana Ampudia",
+      "speakerId": "mariana-ampudia",
+      "language": "es",
+      "tradition": "Mindfulness / Listening",
+      "practice": "guided",
+      "moods": [
+        "presence"
+      ],
+      "sourceType": "audio",
+      "sourceName": "UC San Diego Center for Mindfulness",
+      "sourceUrl": "https://cih.ucsd.edu/mindfulness/guided-audio",
+      "videoId": null,
+      "audioUrl": "https://cih.ucsd.edu/sites/default/files/2026-09/sound-meditation-mariana.mp3",
+      "thumbnail": null,
+      "durationSec": 271,
+      "sourceDurationSec": 271,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Ampudia uses the sounds around the listener as the starting point for a short sit.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "zayda-vallejo-amor-incondicional-practica-breve",
+      "title": "Amor incondicional: práctica breve",
+      "speaker": "Zayda Vallejo",
+      "speakerId": "zayda-vallejo",
+      "language": "es",
+      "tradition": "Mindfulness / MBSR",
+      "practice": "metta",
+      "moods": [
+        "kindness",
+        "reflection"
+      ],
+      "sourceType": "audio",
+      "sourceName": "UC San Diego Center for Mindfulness",
+      "sourceUrl": "https://cih.ucsd.edu/mindfulness/guided-audio",
+      "videoId": null,
+      "audioUrl": "https://cih.ucsd.edu/sites/default/files/2026-09/8-min-loving-kindness-amor-incondicional-zayda-vallejo.m4a",
+      "thumbnail": null,
+      "durationSec": 488,
+      "sourceDurationSec": 488,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A short loving-kindness practice in Vallejo’s voice.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "zayda-vallejo-amor-incondicional",
+      "title": "Amor incondicional",
+      "speaker": "Zayda Vallejo",
+      "speakerId": "zayda-vallejo",
+      "language": "es",
+      "tradition": "Mindfulness / MBSR",
+      "practice": "metta",
+      "moods": [
+        "kindness",
+        "reflection"
+      ],
+      "sourceType": "audio",
+      "sourceName": "UC San Diego Center for Mindfulness",
+      "sourceUrl": "https://cih.ucsd.edu/mindfulness/guided-audio",
+      "videoId": null,
+      "audioUrl": "https://cih.ucsd.edu/sites/default/files/2026-09/21-min-loving-kindness-amor-incondicional-zayda-vallejo.m4a",
+      "thumbnail": null,
+      "durationSec": 1272,
+      "sourceDurationSec": 1272,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A longer sit with time to stay with each wish of goodwill.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "zayda-vallejo-escaneo-corporal",
+      "title": "Escaneo corporal",
+      "speaker": "Zayda Vallejo",
+      "speakerId": "zayda-vallejo",
+      "language": "es",
+      "tradition": "Mindfulness / MBSR",
+      "practice": "body-scan",
+      "moods": [
+        "body-scan",
+        "calm"
+      ],
+      "sourceType": "audio",
+      "sourceName": "UC San Diego Center for Mindfulness",
+      "sourceUrl": "https://cih.ucsd.edu/mindfulness/guided-audio",
+      "videoId": null,
+      "audioUrl": "https://cih.ucsd.edu/sites/default/files/2026-09/39-min-body-scan-escaneo-corporal-zayda-vallejo.m4a",
+      "thumbnail": null,
+      "durationSec": 2352,
+      "sourceDurationSec": 2352,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A full-length body scan from the UC San Diego Center for Mindfulness collection.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "david-lorey-atencion-plena-del-cuerpo",
+      "title": "Atención plena del cuerpo",
+      "speaker": "David Lorey",
+      "speakerId": "david-lorey",
+      "language": "es",
+      "tradition": "Insight / IMC",
+      "practice": "body-scan",
+      "moods": [
+        "body-scan",
+        "calm"
+      ],
+      "sourceType": "audio",
+      "sourceName": "AudioDharma",
+      "sourceUrl": "https://www.audiodharma.org/talks/25852",
+      "videoId": null,
+      "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25852/20260713-unknown-irc-retreat_talk_7_13_2026_9_12_21_am.mp3",
+      "thumbnail": null,
+      "durationSec": 2298,
+      "sourceDurationSec": 2298,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Morning retreat instructions on using the body as the starting point for mindfulness.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "david-lorey-refugio-en-el-dharma",
+      "title": "Refugio en el Dharma",
+      "speaker": "David Lorey",
+      "speakerId": "david-lorey",
+      "language": "es",
+      "tradition": "Insight / IMC",
+      "practice": "talk",
+      "moods": [
+        "reflection",
+        "perspective"
+      ],
+      "sourceType": "audio",
+      "sourceName": "AudioDharma",
+      "sourceUrl": "https://www.audiodharma.org/talks/25862",
+      "videoId": null,
+      "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25862/20260714-unknown-irc-retreat_talk_7_14_2026_4_41_56_pm.mp3",
+      "thumbnail": null,
+      "durationSec": 2363,
+      "sourceDurationSec": 2363,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A retreat talk on what it means to take refuge in the Buddhist teachings.",
+      "guidanceLevel": "talk",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "david-lorey-sati-de-las-emociones",
+      "title": "Sati de las emociones",
+      "speaker": "David Lorey",
+      "speakerId": "david-lorey",
+      "language": "es",
+      "tradition": "Insight / IMC",
+      "practice": "guided",
+      "moods": [
+        "presence"
+      ],
+      "sourceType": "audio",
+      "sourceName": "AudioDharma",
+      "sourceUrl": "https://www.audiodharma.org/talks/25870",
+      "videoId": null,
+      "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25870/20260715-unknown-irc-retreat_talk_7_15_2026_9_15_56_am.mp3",
+      "thumbnail": null,
+      "durationSec": 2543,
+      "sourceDurationSec": 2543,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Lorey guides the morning practice of bringing mindfulness to emotions.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "pablo-dors-el-ejercicio-lento-de-lo-cotidiano",
+      "title": "El ejercicio lento de lo cotidiano",
+      "speaker": "Pablo d’Ors",
+      "speakerId": "pablo-dors",
+      "language": "es",
+      "tradition": "Christian Contemplation",
+      "practice": "talk",
+      "moods": [
+        "reflection",
+        "perspective"
+      ],
+      "sourceType": "audio",
+      "sourceName": "BBVA Aprendemos Juntos",
+      "sourceUrl": "https://podcast.ausha.co/bbva-aprendemos-juntos/pablo-d-ors-la-meditacion-es-un-camino-radical-para-el-autoconocimiento",
+      "videoId": null,
+      "audioUrl": "https://audio.ausha.co/31VnVuGYQ0RL.mp3?t=1794837533",
+      "thumbnail": null,
+      "durationSec": 3482,
+      "sourceDurationSec": 3482,
+      "startSec": 0,
+      "endSec": null,
+      "description": "The Aprendemos Juntos podcast conversation on silence, attention, and daily practice.",
+      "guidanceLevel": "talk",
+      "lockScreenReady": true,
+      "verifiedAt": "2026-12-01"
+    },
+    {
       "id": "sam-harris-lesson-on-gratitude",
       "title": "A Lesson on Gratitude",
       "speaker": "Sam Harris",
       "speakerId": "sam-harris",
+      "language": "en",
       "tradition": "Secular / Non-Dual",
       "practice": "reset",
       "moods": [
@@ -2189,6 +3265,7 @@
       "title": "Deconstructing the Self",
       "speaker": "Sam Harris",
       "speakerId": "sam-harris",
+      "language": "en",
       "tradition": "Secular / Non-Dual",
       "practice": "non-dual",
       "moods": [
@@ -2216,6 +3293,7 @@
       "title": "The Lessons of Death",
       "speaker": "Sam Harris",
       "speakerId": "sam-harris",
+      "language": "en",
       "tradition": "Secular / Non-Dual",
       "practice": "talk",
       "moods": [
@@ -2243,6 +3321,7 @@
       "title": "The Self Is an Illusion",
       "speaker": "Sam Harris",
       "speakerId": "sam-harris",
+      "language": "en",
       "tradition": "Secular / Non-Dual",
       "practice": "non-dual",
       "moods": [
@@ -2270,6 +3349,7 @@
       "title": "Five Seconds vs. Five Days",
       "speaker": "Sam Harris",
       "speakerId": "sam-harris",
+      "language": "en",
       "tradition": "Secular / Non-Dual",
       "practice": "reset",
       "moods": [
@@ -2297,6 +3377,7 @@
       "title": "Mindfulness Meditation (9 Minutes)",
       "speaker": "Sam Harris",
       "speakerId": "sam-harris",
+      "language": "en",
       "tradition": "Secular / Non-Dual",
       "practice": "guided",
       "moods": [
@@ -2324,6 +3405,7 @@
       "title": "You Don't Need to Stop Your Thoughts to Be Free",
       "speaker": "Sam Harris",
       "speakerId": "sam-harris",
+      "language": "en",
       "tradition": "Secular / Non-Dual",
       "practice": "talk",
       "moods": [
@@ -2351,6 +3433,7 @@
       "title": "You Are Not Your Thoughts",
       "speaker": "Sam Harris",
       "speakerId": "sam-harris",
+      "language": "en",
       "tradition": "Secular / Non-Dual",
       "practice": "non-dual",
       "moods": [
@@ -2378,6 +3461,7 @@
       "title": "Looking for the Self (26-Minute Meditation)",
       "speaker": "Sam Harris",
       "speakerId": "sam-harris",
+      "language": "en",
       "tradition": "Secular / Non-Dual",
       "practice": "non-dual",
       "moods": [
@@ -2405,6 +3489,7 @@
       "title": "Music and Life",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "talk",
       "moods": [
@@ -2432,6 +3517,7 @@
       "title": "The Dream of Life",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "talk",
       "moods": [
@@ -2459,6 +3545,7 @@
       "title": "Why Not Now",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "guided",
       "moods": [
@@ -2486,6 +3573,7 @@
       "title": "You Can't Do It: Effortless Presence",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "non-dual",
       "moods": [
@@ -2513,6 +3601,7 @@
       "title": "The Art of Meditation",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "talk",
       "moods": [
@@ -2540,6 +3629,7 @@
       "title": "Listen: Guided Meditation",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "guided",
       "moods": [
@@ -2567,6 +3657,7 @@
       "title": "Guided Meditation: Listening and Vocalizing",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "guided",
       "moods": [
@@ -2594,6 +3685,7 @@
       "title": "Beyond Good and Bad: Meditation and Flow",
       "speaker": "Alan Watts",
       "speakerId": "alan-watts",
+      "language": "en",
       "tradition": "Zen / Taoism",
       "practice": "talk",
       "moods": [
@@ -2621,6 +3713,7 @@
       "title": "On Waking Up (Why We Prefer Sleep)",
       "speaker": "Anthony de Mello",
       "speakerId": "anthony-de-mello",
+      "language": "en",
       "tradition": "Jesuit / Non-Dual Humor",
       "practice": "wonder",
       "moods": [
@@ -2650,6 +3743,7 @@
       "title": "Waking Up to Life",
       "speaker": "Anthony de Mello",
       "speakerId": "anthony-de-mello",
+      "language": "en",
       "tradition": "Jesuit / Non-Dual Humor",
       "practice": "wonder",
       "moods": [
@@ -2679,6 +3773,7 @@
       "title": "Pure Awareness & The Elephant and the Blind",
       "speaker": "Thomas Metzinger",
       "speakerId": "thomas-metzinger",
+      "language": "en",
       "tradition": "Philosophy of Mind / Phenomenology",
       "practice": "non-dual",
       "moods": [
@@ -2707,6 +3802,7 @@
       "title": "Why the \"Self\" Isn't a Substance",
       "speaker": "Thomas Metzinger",
       "speakerId": "thomas-metzinger",
+      "language": "en",
       "tradition": "Philosophy of Mind / Phenomenology",
       "practice": "wonder",
       "moods": [
@@ -2735,6 +3831,7 @@
       "title": "The Ego Tunnel",
       "speaker": "Thomas Metzinger",
       "speakerId": "thomas-metzinger",
+      "language": "en",
       "tradition": "Philosophy of Mind / Phenomenology",
       "practice": "wonder",
       "moods": [
@@ -2763,6 +3860,7 @@
       "title": "Meditation: Eyes Closed or Eyes Open?",
       "speaker": "James Low",
       "speakerId": "james-low",
+      "language": "en",
       "tradition": "Dzogchen / Tibetan",
       "practice": "guided",
       "moods": [
@@ -2791,6 +3889,7 @@
       "title": "Let the Mind Play",
       "speaker": "James Low",
       "speakerId": "james-low",
+      "language": "en",
       "tradition": "Dzogchen / Tibetan",
       "practice": "non-dual",
       "moods": [
@@ -2820,6 +3919,7 @@
       "title": "Wisdom, Predictive Processing & Rationality",
       "speaker": "John Vervaeke",
       "speakerId": "john-vervaeke",
+      "language": "en",
       "tradition": "Cognitive Science / Contemplative",
       "practice": "wonder",
       "moods": [
@@ -2848,6 +3948,7 @@
       "title": "How to Meditate: An Ecology of Attention",
       "speaker": "John Vervaeke",
       "speakerId": "john-vervaeke",
+      "language": "en",
       "tradition": "Cognitive Science / Contemplative",
       "practice": "guided",
       "moods": [
@@ -2876,6 +3977,7 @@
       "title": "Meditating with John Vervaeke (Guided Sit)",
       "speaker": "John Vervaeke",
       "speakerId": "john-vervaeke",
+      "language": "en",
       "tradition": "Cognitive Science / Contemplative",
       "practice": "guided",
       "moods": [
@@ -2904,6 +4006,7 @@
       "title": "Loving Awareness (Short Practice)",
       "speaker": "Ram Dass",
       "speakerId": "ram-dass",
+      "language": "en",
       "tradition": "Bhakti / Mindfulness",
       "practice": "metta",
       "moods": [
@@ -2931,6 +4034,7 @@
       "title": "Getting High, Getting Low & The Cosmic Joke",
       "speaker": "Ram Dass",
       "speakerId": "ram-dass",
+      "language": "en",
       "tradition": "Bhakti / Loving Awareness",
       "practice": "wonder",
       "moods": [
@@ -2959,6 +4063,7 @@
       "title": "Just Be: Guided Meditation",
       "speaker": "Ram Dass",
       "speakerId": "ram-dass",
+      "language": "en",
       "tradition": "Bhakti / Mindfulness",
       "practice": "guided",
       "moods": [
@@ -2986,6 +4091,7 @@
       "title": "The Freedom of Being Nobody",
       "speaker": "Ram Dass",
       "speakerId": "ram-dass",
+      "language": "en",
       "tradition": "Bhakti / Loving Awareness",
       "practice": "wonder",
       "moods": [
@@ -3015,6 +4121,7 @@
       "title": "Culture Is Not Your Friend",
       "speaker": "Terence McKenna",
       "speakerId": "terence-mckenna",
+      "language": "en",
       "tradition": "Psychedelic Philosophy / Wonder",
       "practice": "wonder",
       "moods": [
@@ -3043,6 +4150,7 @@
       "title": "Nature Loves Courage",
       "speaker": "Terence McKenna",
       "speakerId": "terence-mckenna",
+      "language": "en",
       "tradition": "Psychedelic Philosophy / Wonder",
       "practice": "wonder",
       "moods": [
@@ -3071,6 +4179,7 @@
       "title": "Two Bad Bricks & The Cure for Perfectionism",
       "speaker": "Ajahn Brahm",
       "speakerId": "ajahn-brahm",
+      "language": "en",
       "tradition": "Thai Forest / Theravada",
       "practice": "wonder",
       "moods": [
@@ -3100,6 +4209,7 @@
       "title": "Breath, Kindness, and Stillness",
       "speaker": "Ajahn Brahm",
       "speakerId": "ajahn-brahm",
+      "language": "en",
       "tradition": "Theravada / Forest Tradition",
       "practice": "breath",
       "moods": [
@@ -3127,6 +4237,7 @@
       "title": "Body Scan, Letting Go, and Silent Sitting",
       "speaker": "Ajahn Brahm",
       "speakerId": "ajahn-brahm",
+      "language": "en",
       "tradition": "Theravada / Forest Tradition",
       "practice": "body-scan",
       "moods": [
@@ -3154,6 +4265,7 @@
       "title": "Ode to a Flower",
       "speaker": "Richard Feynman",
       "speakerId": "richard-feynman",
+      "language": "en",
       "tradition": "Physics / Scientific Wonder",
       "practice": "wonder",
       "moods": [
@@ -3182,6 +4294,7 @@
       "title": "The Pleasure of Not Knowing",
       "speaker": "Richard Feynman",
       "speakerId": "richard-feynman",
+      "language": "en",
       "tradition": "Physics / Scientific Wonder",
       "practice": "wonder",
       "moods": [
@@ -3210,6 +4323,7 @@
       "title": "Fun to Imagine: Fire & Stored Sunlight",
       "speaker": "Richard Feynman",
       "speakerId": "richard-feynman",
+      "language": "en",
       "tradition": "Physics / Scientific Wonder",
       "practice": "wonder",
       "moods": [
@@ -3238,6 +4352,7 @@
       "title": "Fun to Imagine: Jiggling Atoms",
       "speaker": "Richard Feynman",
       "speakerId": "richard-feynman",
+      "language": "en",
       "tradition": "Physics / Scientific Wonder",
       "practice": "wonder",
       "moods": [
@@ -3266,6 +4381,7 @@
       "title": "Reality Tunnels & Model Agnosticism",
       "speaker": "Robert Anton Wilson",
       "speakerId": "robert-anton-wilson",
+      "language": "en",
       "tradition": "Agnostic Philosophy / Cybernetics",
       "practice": "wonder",
       "moods": [
@@ -3294,6 +4410,7 @@
       "title": "Maybe Logic Exercises",
       "speaker": "Robert Anton Wilson",
       "speakerId": "robert-anton-wilson",
+      "language": "en",
       "tradition": "Agnostic Philosophy / Cybernetics",
       "practice": "wonder",
       "moods": [
@@ -3323,6 +4440,7 @@
       "title": "On Consciousness",
       "speaker": "Joseph Campbell",
       "speakerId": "joseph-campbell",
+      "language": "en",
       "tradition": "Comparative Mythology",
       "practice": "wonder",
       "moods": [
@@ -3351,6 +4469,7 @@
       "title": "Follow Your Bliss & The Rapture of Being Alive",
       "speaker": "Joseph Campbell",
       "speakerId": "joseph-campbell",
+      "language": "en",
       "tradition": "Comparative Mythology",
       "practice": "wonder",
       "moods": [
@@ -3379,6 +4498,7 @@
       "title": "Refuge in Truth",
       "speaker": "Tara Brach",
       "speakerId": "tara-brach",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "reset",
       "moods": [
@@ -3406,6 +4526,7 @@
       "title": "The RAIN of Self-Compassion",
       "speaker": "Tara Brach",
       "speakerId": "tara-brach",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "metta",
       "moods": [
@@ -3433,6 +4554,7 @@
       "title": "Wisdom for Troubled Times",
       "speaker": "Joseph Goldstein",
       "speakerId": "joseph-goldstein",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "reset",
       "moods": [
@@ -3460,6 +4582,7 @@
       "title": "Mindfulness: A Practical Guide to Awakening",
       "speaker": "Joseph Goldstein",
       "speakerId": "joseph-goldstein",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "breath",
       "moods": [
@@ -3487,6 +4610,7 @@
       "title": "10-Minute Non-Sleep Deep Rest (NSDR)",
       "speaker": "Andrew Huberman",
       "speakerId": "andrew-huberman",
+      "language": "en",
       "tradition": "Secular / Neuroscience",
       "practice": "sleep-nsdr",
       "moods": [
@@ -3514,6 +4638,7 @@
       "title": "20-Minute Non-Sleep Deep Rest (NSDR)",
       "speaker": "Andrew Huberman",
       "speakerId": "andrew-huberman",
+      "language": "en",
       "tradition": "Secular / Neuroscience",
       "practice": "sleep-nsdr",
       "moods": [
@@ -3541,6 +4666,7 @@
       "title": "30-Minute Non-Sleep Deep Rest (NSDR)",
       "speaker": "Andrew Huberman",
       "speakerId": "andrew-huberman",
+      "language": "en",
       "tradition": "Secular / Neuroscience",
       "practice": "sleep-nsdr",
       "moods": [
@@ -3568,6 +4694,7 @@
       "title": "Five-Minute Effortless Mindfulness Glimpse",
       "speaker": "Loch Kelly",
       "speakerId": "loch-kelly",
+      "language": "en",
       "tradition": "Non-Dual / Effortless Mindfulness",
       "practice": "non-dual",
       "moods": [
@@ -3595,6 +4722,7 @@
       "title": "Mind, Meaning & Consciousness in the Age of AI",
       "speaker": "Douglas Hofstadter",
       "speakerId": "douglas-hofstadter",
+      "language": "en",
       "tradition": "Cognitive Science / Strange Loops",
       "practice": "wonder",
       "moods": [
@@ -3623,6 +4751,7 @@
       "title": "What Is a Strange Loop and What Is It Like to Be One?",
       "speaker": "Douglas Hofstadter",
       "speakerId": "douglas-hofstadter",
+      "language": "en",
       "tradition": "Cognitive Science / Strange Loops",
       "practice": "wonder",
       "moods": [
@@ -3651,6 +4780,7 @@
       "title": "What Is a Book?",
       "speaker": "Jorge Luis Borges",
       "speakerId": "jorge-luis-borges",
+      "language": "en",
       "tradition": "Literature / Metaphysics",
       "practice": "wonder",
       "moods": [
@@ -3669,7 +4799,7 @@
       "sourceDurationSec": 242,
       "startSec": 0,
       "endSec": null,
-      "description": "Borges's own luminous English voice contemplating books as magical extensions of memory and imagination—every page reborn anew whenever a mind meets it.",
+      "description": "Borges reflects in English on a book as an extension of memory and imagination, and on what happens when someone reads it.",
       "guidanceLevel": "contemplation",
       "lockScreenReady": false,
       "verifiedAt": "2026-11-30"
@@ -3679,6 +4809,7 @@
       "title": "The Metaphor: Time, Dreams & Mirrors (Harvard 1967)",
       "speaker": "Jorge Luis Borges",
       "speakerId": "jorge-luis-borges",
+      "language": "en",
       "tradition": "Literature / Metaphysics",
       "practice": "wonder",
       "moods": [
@@ -3688,7 +4819,7 @@
         "evening"
       ],
       "sourceType": "youtube",
-      "sourceName": "YouTube · Harvard Norton Lectures Archive",
+      "sourceName": "YouTube · church0Fnoise",
       "sourceUrl": "https://www.youtube.com/watch?v=MBO_rp3k6yk",
       "videoId": "MBO_rp3k6yk",
       "audioUrl": null,
@@ -3697,16 +4828,45 @@
       "sourceDurationSec": 569,
       "startSec": 0,
       "endSec": null,
-      "description": "From his legendary Harvard Norton Lectures in English: Borges traces humanity's timeless metaphors—time as a river, life as a dream, mind as a labyrinth—with quiet enchantment.",
+      "description": "From Borges’s Harvard lectures in English. He considers how a few familiar comparisons can give rise to very different poems.",
       "guidanceLevel": "contemplation",
       "lockScreenReady": false,
       "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "jorge-luis-borges-literatura-cine-tango",
+      "title": "La literatura, el cine y el tango",
+      "speaker": "Jorge Luis Borges",
+      "speakerId": "jorge-luis-borges",
+      "language": "es",
+      "tradition": "Literature / Infinity",
+      "practice": "wonder",
+      "moods": [
+        "poetry",
+        "wonder",
+        "reflection"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "Archivo Prisma",
+      "sourceUrl": "https://www.archivorta.com.ar/asset/jorge-luis-borges-habla-sobre-la-literatura-el-cine-y-el-tango-00-00-1984/",
+      "videoId": "eDb_HCveylU",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/eDb_HCveylU/hqdefault.jpg",
+      "durationSec": 949,
+      "sourceDurationSec": 949,
+      "startSec": 0,
+      "endSec": null,
+      "description": "In a 1984 interview, Borges considers what film can do with a story and what happened when directors adapted his own.",
+      "guidanceLevel": "contemplation",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
     },
     {
       "id": "zhuangzi-serenity-taoism",
       "title": "Zhuangzi: Serenity & Effortless Ease",
       "speaker": "Zhuangzi",
       "speakerId": "zhuangzi",
+      "language": "en",
       "tradition": "Taoism / Classic Parables",
       "practice": "wonder",
       "moods": [
@@ -3736,6 +4896,7 @@
       "title": "The Humorist Mystic: Alan Watts on Chuang Tzu",
       "speaker": "Zhuangzi",
       "speakerId": "zhuangzi",
+      "language": "en",
       "tradition": "Taoism / Classic Parables",
       "practice": "wonder",
       "moods": [
@@ -3764,6 +4925,7 @@
       "title": "Watching the Wild Theater of Mind",
       "speaker": "Duncan Trussell",
       "speakerId": "duncan-trussell",
+      "language": "en",
       "tradition": "Contemplative Humor / Bhakti",
       "practice": "wonder",
       "moods": [
@@ -3792,6 +4954,7 @@
       "title": "Playful Presence: Guided Meditation",
       "speaker": "Duncan Trussell",
       "speakerId": "duncan-trussell",
+      "language": "en",
       "tradition": "Contemplative Humor / Bhakti",
       "practice": "guided",
       "moods": [
@@ -3820,6 +4983,7 @@
       "title": "Guided Mindfulness & Compassion",
       "speaker": "Jon Kabat-Zinn",
       "speakerId": "jon-kabat-zinn",
+      "language": "en",
       "tradition": "Secular / MBSR",
       "practice": "guided",
       "moods": [
@@ -3847,6 +5011,7 @@
       "title": "Mindfulness as Pure Awareness",
       "speaker": "Jon Kabat-Zinn",
       "speakerId": "jon-kabat-zinn",
+      "language": "en",
       "tradition": "Secular / MBSR",
       "practice": "breath",
       "moods": [
@@ -3874,6 +5039,7 @@
       "title": "Meeting Self-Judgment with Loving-Kindness",
       "speaker": "Jack Kornfield",
       "speakerId": "jack-kornfield",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "metta",
       "moods": [
@@ -3901,6 +5067,7 @@
       "title": "Guided Loving-Kindness Meditation",
       "speaker": "Jack Kornfield",
       "speakerId": "jack-kornfield",
+      "language": "en",
       "tradition": "Insight / Vipassana",
       "practice": "metta",
       "moods": [
@@ -3928,6 +5095,7 @@
       "title": "On Walking Meditation",
       "speaker": "Thich Nhat Hanh",
       "speakerId": "thich-nhat-hanh",
+      "language": "en",
       "tradition": "Zen / Plum Village",
       "practice": "walking",
       "moods": [
@@ -3955,6 +5123,7 @@
       "title": "Calm, Ease: Guided Meditation",
       "speaker": "Thich Nhat Hanh",
       "speakerId": "thich-nhat-hanh",
+      "language": "en",
       "tradition": "Zen / Plum Village",
       "practice": "breath",
       "moods": [
@@ -3982,6 +5151,7 @@
       "title": "Return from Experience to Yourself",
       "speaker": "Rupert Spira",
       "speakerId": "rupert-spira",
+      "language": "en",
       "tradition": "Non-Dual / Direct Path",
       "practice": "non-dual",
       "moods": [
@@ -4009,6 +5179,7 @@
       "title": "Let Go of Experience and Recognise the Self",
       "speaker": "Rupert Spira",
       "speakerId": "rupert-spira",
+      "language": "en",
       "tradition": "Non-Dual / Direct Path",
       "practice": "non-dual",
       "moods": [
@@ -4036,6 +5207,7 @@
       "title": "The Open Space of Awareness",
       "speaker": "Adyashanti",
       "speakerId": "adyashanti",
+      "language": "en",
       "tradition": "Non-Dual / Zen",
       "practice": "non-dual",
       "moods": [
@@ -4063,6 +5235,7 @@
       "title": "Meditation Is Already Happening",
       "speaker": "Adyashanti",
       "speakerId": "adyashanti",
+      "language": "en",
       "tradition": "Non-Dual / Zen",
       "practice": "non-dual",
       "moods": [
@@ -4090,6 +5263,7 @@
       "title": "Five-Minute Silent Sit",
       "speaker": "Shinzen Young",
       "speakerId": "shinzen-young",
+      "language": "en",
       "tradition": "Unified Mindfulness",
       "practice": "guided",
       "moods": [
@@ -4117,6 +5291,7 @@
       "title": "Be Still: Zen Body & Ease",
       "speaker": "Henry Shukman",
       "speakerId": "henry-shukman",
+      "language": "en",
       "tradition": "Zen / Sanbo Zen",
       "practice": "body-scan",
       "moods": [
@@ -4144,6 +5319,7 @@
       "title": "Nervous System Reset",
       "speaker": "Henry Shukman",
       "speakerId": "henry-shukman",
+      "language": "en",
       "tradition": "Zen / Sanbo Zen",
       "practice": "body-scan",
       "moods": [
@@ -4171,6 +5347,7 @@
       "title": "10-Minute Reset NSDR (Yoga Nidra)",
       "speaker": "Kelly Boys",
       "speakerId": "kelly-boys",
+      "language": "en",
       "tradition": "Secular / Yoga Nidra",
       "practice": "sleep-nsdr",
       "moods": [
@@ -4198,6 +5375,7 @@
       "title": "Yoga Nidra Body Scan (NSDR)",
       "speaker": "Kelly Boys",
       "speakerId": "kelly-boys",
+      "language": "en",
       "tradition": "Secular / Yoga Nidra",
       "practice": "body-scan",
       "moods": [
@@ -4225,6 +5403,7 @@
       "title": "Letting Your Mind Be As It Is",
       "speaker": "Yongey Mingyur Rinpoche",
       "speakerId": "mingyur-rinpoche",
+      "language": "en",
       "tradition": "Tibetan / Kagyu-Nyingma",
       "practice": "non-dual",
       "moods": [
@@ -4252,6 +5431,7 @@
       "title": "Body, Space, and Open Awareness",
       "speaker": "Yongey Mingyur Rinpoche",
       "speakerId": "mingyur-rinpoche",
+      "language": "en",
       "tradition": "Tibetan / Kagyu-Nyingma",
       "practice": "non-dual",
       "moods": [
@@ -4279,6 +5459,7 @@
       "title": "Tonglen Meditation",
       "speaker": "Pema Chödrön",
       "speakerId": "pema-chodron",
+      "language": "en",
       "tradition": "Tibetan / Shambhala",
       "practice": "metta",
       "moods": [
@@ -4306,6 +5487,7 @@
       "title": "Absolute Silence of the Mind",
       "speaker": "Jiddu Krishnamurti",
       "speakerId": "jiddu-krishnamurti",
+      "language": "en",
       "tradition": "Philosophical Inquiry",
       "practice": "talk",
       "moods": [
@@ -4333,6 +5515,7 @@
       "title": "How Is the Mind to Be Made Quiet?",
       "speaker": "Jiddu Krishnamurti",
       "speakerId": "jiddu-krishnamurti",
+      "language": "en",
       "tradition": "Philosophical Inquiry",
       "practice": "talk",
       "moods": [
@@ -4360,6 +5543,7 @@
       "title": "The One Practice You Need Right Now",
       "speaker": "Eckhart Tolle",
       "speakerId": "eckhart-tolle",
+      "language": "en",
       "tradition": "Contemporary Contemplative",
       "practice": "reset",
       "moods": [
@@ -4387,6 +5571,7 @@
       "title": "Awakening from the Illusion of Self",
       "speaker": "Eckhart Tolle",
       "speakerId": "eckhart-tolle",
+      "language": "en",
       "tradition": "Contemporary Contemplative",
       "practice": "non-dual",
       "moods": [
@@ -4414,6 +5599,7 @@
       "title": "The Immensity of Being",
       "speaker": "Mooji",
       "speakerId": "mooji",
+      "language": "en",
       "tradition": "Non-Dual / Advaita",
       "practice": "non-dual",
       "moods": [
@@ -4441,6 +5627,7 @@
       "title": "Five-Minute Secular Meditation Reset",
       "speaker": "Dan Harris",
       "speakerId": "dan-harris",
+      "language": "en",
       "tradition": "Secular / Mindfulness",
       "practice": "reset",
       "moods": [
@@ -4468,6 +5655,7 @@
       "title": "Finding Peace from Mind",
       "speaker": "Naval Ravikant",
       "speakerId": "naval-ravikant",
+      "language": "en",
       "tradition": "Secular / Contemplative",
       "practice": "talk",
       "moods": [
@@ -4489,6 +5677,408 @@
       "guidanceLevel": "contemplation",
       "lockScreenReady": false,
       "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "pablo-dors-escuchar-con-atencion",
+      "title": "Escuchar con atención",
+      "speaker": "Pablo d’Ors",
+      "speakerId": "pablo-dors",
+      "language": "es",
+      "tradition": "Christian Contemplation",
+      "practice": "talk",
+      "moods": [
+        "reflection",
+        "perspective"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · AprendemosJuntos",
+      "sourceUrl": "https://www.youtube.com/watch?v=zgmf-viM3II",
+      "videoId": "zgmf-viM3II",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/zgmf-viM3II/hqdefault.jpg",
+      "durationSec": 349,
+      "sourceDurationSec": 349,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Three ways of teaching children to listen, from a conversation with Aprendemos Juntos.",
+      "guidanceLevel": "talk",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "pablo-dors-la-meditacion-y-el-autoconocimiento",
+      "title": "La meditación y el autoconocimiento",
+      "speaker": "Pablo d’Ors",
+      "speakerId": "pablo-dors",
+      "language": "es",
+      "tradition": "Christian Contemplation",
+      "practice": "talk",
+      "moods": [
+        "reflection",
+        "perspective"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · AprendemosJuntos",
+      "sourceUrl": "https://www.youtube.com/watch?v=pG7mMRYTP6Q",
+      "videoId": "pG7mMRYTP6Q",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/pG7mMRYTP6Q/hqdefault.jpg",
+      "durationSec": 365,
+      "sourceDurationSec": 365,
+      "startSec": 0,
+      "endSec": null,
+      "description": "D’Ors describes what becomes apparent when he sits with distraction and silence.",
+      "guidanceLevel": "talk",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "monica-cavalle-la-raiz-sapiencial-de-la-filosofia",
+      "title": "La raíz sapiencial de la filosofía",
+      "speaker": "Mónica Cavallé",
+      "speakerId": "monica-cavalle",
+      "language": "es",
+      "tradition": "Philosophical Inquiry",
+      "practice": "talk",
+      "moods": [
+        "reflection",
+        "perspective"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Ecocentro Ecosofía",
+      "sourceUrl": "https://www.youtube.com/watch?v=G6OewbRrKX8",
+      "videoId": "G6OewbRrKX8",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/G6OewbRrKX8/hqdefault.jpg",
+      "durationSec": 2388,
+      "sourceDurationSec": 2388,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Cavallé traces a view of philosophy as a practice shared across Eastern and Western traditions.",
+      "guidanceLevel": "talk",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "monica-cavalle-el-autoconocimiento",
+      "title": "El autoconocimiento",
+      "speaker": "Mónica Cavallé",
+      "speakerId": "monica-cavalle",
+      "language": "es",
+      "tradition": "Philosophical Inquiry",
+      "practice": "non-dual",
+      "moods": [
+        "inquiry",
+        "presence"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Televisión Consciente",
+      "sourceUrl": "https://www.youtube.com/watch?v=LY-psiE2oDo",
+      "videoId": "LY-psiE2oDo",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/LY-psiE2oDo/hqdefault.jpg",
+      "durationSec": 3970,
+      "sourceDurationSec": 3970,
+      "startSec": 0,
+      "endSec": null,
+      "description": "In conversation with Javier Esteban, Cavallé examines the feeling of separateness and the possibility of seeing through it.",
+      "guidanceLevel": "contemplation",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "dario-sztajnszrajber-filosofia-para-todos",
+      "title": "Filosofía para todos",
+      "speaker": "Darío Sztajnszrajber",
+      "speakerId": "dario-sztajnszrajber",
+      "language": "es",
+      "tradition": "Philosophy",
+      "practice": "wonder",
+      "moods": [
+        "wonder",
+        "inquiry"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · TEDx Talks",
+      "sourceUrl": "https://www.youtube.com/watch?v=5pMuisIc08k",
+      "videoId": "5pMuisIc08k",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/5pMuisIc08k/hqdefault.jpg",
+      "durationSec": 929,
+      "sourceDurationSec": 929,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Sztajnszrajber asks what philosophy is for, and what we assume when we ask for its use.",
+      "guidanceLevel": "contemplation",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "claudio-naranjo-meditacion-guiada",
+      "title": "Meditación guiada",
+      "speaker": "Claudio Naranjo",
+      "speakerId": "claudio-naranjo",
+      "language": "es",
+      "tradition": "Contemplation / Psychology",
+      "practice": "guided",
+      "moods": [
+        "presence"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Fundación Claudio Naranjo",
+      "sourceUrl": "https://www.youtube.com/watch?v=wWIvw_crpw8",
+      "videoId": "wWIvw_crpw8",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/wWIvw_crpw8/hqdefault.jpg",
+      "durationSec": 734,
+      "sourceDurationSec": 734,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A short sit in Naranjo’s voice, preserved by his foundation.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "claudio-naranjo-aqui-y-ahora",
+      "title": "Aquí y ahora",
+      "speaker": "Claudio Naranjo",
+      "speakerId": "claudio-naranjo",
+      "language": "es",
+      "tradition": "Contemplation / Psychology",
+      "practice": "guided",
+      "moods": [
+        "presence"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Fundación Claudio Naranjo",
+      "sourceUrl": "https://www.youtube.com/watch?v=IFW_7IS7-ZQ",
+      "videoId": "IFW_7IS7-ZQ",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/IFW_7IS7-ZQ/hqdefault.jpg",
+      "durationSec": 2232,
+      "sourceDurationSec": 2232,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Naranjo guides a practice of staying with what is happening now.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "vicente-simon-meditacion-de-la-respiracion",
+      "title": "Meditación de la respiración",
+      "speaker": "Vicente Simón",
+      "speakerId": "vicente-simon",
+      "language": "es",
+      "tradition": "Mindfulness / Compassion",
+      "practice": "breath",
+      "moods": [
+        "breath",
+        "focus"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Vicente Simón",
+      "sourceUrl": "https://www.youtube.com/watch?v=rOa0EYX0pgE",
+      "videoId": "rOa0EYX0pgE",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/rOa0EYX0pgE/hqdefault.jpg",
+      "durationSec": 665,
+      "sourceDurationSec": 665,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Simón guides attention back to the breath in a practice from Mindfulness y compasión.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "javier-garcia-campayo-aprende-a-meditar",
+      "title": "Aprende a meditar",
+      "speaker": "Javier García Campayo",
+      "speakerId": "javier-garcia-campayo",
+      "language": "es",
+      "tradition": "Secular Mindfulness",
+      "practice": "guided",
+      "moods": [
+        "presence"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Sobre La Cuerda",
+      "sourceUrl": "https://www.youtube.com/watch?v=Gr6mDbBd7m0",
+      "videoId": "Gr6mDbBd7m0",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/Gr6mDbBd7m0/hqdefault.jpg",
+      "durationSec": 436,
+      "sourceDurationSec": 436,
+      "startSec": 0,
+      "endSec": null,
+      "description": "García Campayo takes his interviewer through a brief meditation during an episode of Sobre La Cuerda.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "gerardo-abboud-la-sabiduria-del-budismo-tibetano",
+      "title": "La sabiduría del budismo tibetano",
+      "speaker": "Gerardo Abboud",
+      "speakerId": "gerardo-abboud",
+      "language": "es",
+      "tradition": "Tibetan Buddhism",
+      "practice": "talk",
+      "moods": [
+        "reflection",
+        "perspective"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Editorial Sukha",
+      "sourceUrl": "https://www.youtube.com/watch?v=nd7PFBIvlfk",
+      "videoId": "nd7PFBIvlfk",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/nd7PFBIvlfk/hqdefault.jpg",
+      "durationSec": 3833,
+      "sourceDurationSec": 3833,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Abboud discusses Tibetan Buddhist practice with Mar Delgado for Editorial Sukha.",
+      "guidanceLevel": "talk",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "ramiro-calle-metta-bhavana",
+      "title": "Metta bhavana",
+      "speaker": "Ramiro Calle",
+      "speakerId": "ramiro-calle",
+      "language": "es",
+      "tradition": "Yoga / Meditation",
+      "practice": "metta",
+      "moods": [
+        "kindness",
+        "reflection"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Encuentros Eleusinos",
+      "sourceUrl": "https://www.youtube.com/watch?v=4sINegLwG_Y",
+      "videoId": "4sINegLwG_Y",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/4sINegLwG_Y/hqdefault.jpg",
+      "durationSec": 1662,
+      "sourceDurationSec": 1662,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Calle guides a loving-kindness meditation at the Encuentros Eleusinos gathering in Miraflores.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "miriam-omnyrium-yoga-nidra-para-empezar",
+      "title": "Yoga nidra para empezar",
+      "speaker": "Miriam (Omnyrium)",
+      "speakerId": "miriam-omnyrium",
+      "language": "es",
+      "tradition": "Yoga Nidra",
+      "practice": "sleep-nsdr",
+      "moods": [
+        "rest",
+        "evening"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Miriam | Omnyrium",
+      "sourceUrl": "https://www.youtube.com/watch?v=t-jEQFkFM5g",
+      "videoId": "t-jEQFkFM5g",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/t-jEQFkFM5g/hqdefault.jpg",
+      "durationSec": 1617,
+      "sourceDurationSec": 1617,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A beginner’s practice in lying down, moving attention through the body, observing the breath, and visualizing.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "xuan-lan-respiracion-ujjayi",
+      "title": "Respiración ujjayi",
+      "speaker": "Xuan Lan",
+      "speakerId": "xuan-lan",
+      "language": "es",
+      "tradition": "Yoga / Breath",
+      "practice": "breath",
+      "moods": [
+        "breath",
+        "focus"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Xuan Lan Yoga",
+      "sourceUrl": "https://www.youtube.com/watch?v=RyXajBIugZI",
+      "videoId": "RyXajBIugZI",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/RyXajBIugZI/hqdefault.jpg",
+      "durationSec": 343,
+      "sourceDurationSec": 343,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A demonstration of the audible ujjayi breath used in yoga.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "xuan-lan-meditacion-con-escaneo-corporal",
+      "title": "Meditación con escaneo corporal",
+      "speaker": "Xuan Lan",
+      "speakerId": "xuan-lan",
+      "language": "es",
+      "tradition": "Yoga / Breath",
+      "practice": "body-scan",
+      "moods": [
+        "body-scan",
+        "calm"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Xuan Lan Yoga",
+      "sourceUrl": "https://www.youtube.com/watch?v=qcYjW-onzZY",
+      "videoId": "qcYjW-onzZY",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/qcYjW-onzZY/hqdefault.jpg",
+      "durationSec": 733,
+      "sourceDurationSec": 733,
+      "startSec": 0,
+      "endSec": null,
+      "description": "Xuan Lan guides a scan of the body in a session from her yoga studio.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "yolanda-calvo-meditar-en-la-naturaleza",
+      "title": "Meditar en la naturaleza",
+      "speaker": "Yolanda Calvo",
+      "speakerId": "yolanda-calvo",
+      "language": "es",
+      "tradition": "Mindfulness",
+      "practice": "walking",
+      "moods": [
+        "movement",
+        "presence"
+      ],
+      "sourceType": "youtube",
+      "sourceName": "YouTube · Yolanda Calvo",
+      "sourceUrl": "https://www.youtube.com/watch?v=3qqomlkRUeo",
+      "videoId": "3qqomlkRUeo",
+      "audioUrl": null,
+      "thumbnail": "https://i.ytimg.com/vi/3qqomlkRUeo/hqdefault.jpg",
+      "durationSec": 1911,
+      "sourceDurationSec": 1911,
+      "startSec": 0,
+      "endSec": null,
+      "description": "A walking meditation for a beach or a mountain path, guided by Calvo.",
+      "guidanceLevel": "guided",
+      "lockScreenReady": false,
+      "verifiedAt": "2026-12-01"
     }
   ]
 }

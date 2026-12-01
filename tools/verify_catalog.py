@@ -18,6 +18,7 @@ import concurrent.futures
 import json
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -37,9 +38,18 @@ VALID_GUIDANCE = {"guided", "lightly-guided", "contemplation", "talk"}
 
 def http_get(url: str, headers: dict[str, str] | None = None, timeout: int = 12, read_bytes: int = 65536):
     req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        data = resp.read(read_bytes)
-        return resp.status, resp.geturl(), dict(resp.headers.items()), data
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                data = resp.read(read_bytes)
+                return resp.status, resp.geturl(), dict(resp.headers.items()), data
+        except urllib.error.HTTPError as err:
+            if attempt or err.code not in (502, 503, 504):
+                raise
+        except (TimeoutError, ConnectionError, urllib.error.URLError):
+            if attempt:
+                raise
+        time.sleep(1)
 
 
 def ffprobe_duration(url: str, timeout: int = 15) -> float | None:

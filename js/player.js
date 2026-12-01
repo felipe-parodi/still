@@ -16,7 +16,7 @@ window.StillPlayer = (() => {
   let ytPlayer = null;
   let ytReadyPromise = null;
   let ytPollTimer = null;
-  let wakeLock = null;
+  let ytReadyTimer = null;
   let sleepTimerId = null;
   let sleepEndsAt = 0;
   let sleepMode = 'off'; // 'off' | 'end' | number (minutes)
@@ -25,8 +25,9 @@ window.StillPlayer = (() => {
   let autoStartWanted = false;
   let loadSeq = 0;
   let listenedSec = 0;
-  let lastTickMs = 0;
+  let playingSince = 0;
   let loggedThisClip = false;
+  let ownsAmbient = false;
 
   const st = {
     clip: null,
@@ -43,6 +44,14 @@ window.StillPlayer = (() => {
     sleepRemainingSec: 0,
   };
 
+  function setStatus(status) {
+    if (st.status === status) return;
+    const now = performance.now();
+    if (st.status === 'playing') listenedSec += (now - playingSince) / 1000;
+    if (status === 'playing') playingSince = now;
+    st.status = status;
+  }
+
   function emit() {
     const snap = { ...st };
     for (const fn of listeners) {
@@ -55,27 +64,17 @@ window.StillPlayer = (() => {
     return () => listeners.delete(fn);
   }
 
-  /* ---------------- Wake Lock ---------------- */
-  async function acquireWakeLock() {
-    if (!('wakeLock' in navigator)) return;
-    try {
-      if (wakeLock) return;
-      wakeLock = await navigator.wakeLock.request('screen');
-      wakeLock.addEventListener('release', () => { wakeLock = null; });
-    } catch (_) { /* unsupported or low battery */ }
+  function stopOwnAmbient(fadeMs) {
+    if (ownsAmbient) window.StillBell.stopAmbient(fadeMs);
+    ownsAmbient = false;
   }
 
-  function releaseWakeLock() {
-    if (!wakeLock) return;
-    try { wakeLock.release(); } catch (_) {}
-    wakeLock = null;
-  }
-
-  document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible' && st.status === 'playing' && st.clip && st.clip.sourceType === 'youtube') {
-      acquireWakeLock();
+  function startOwnAmbient() {
+    if (window.StillBell && st.ambient !== 'none') {
+      window.StillBell.startAmbient(st.ambient, st.ambientVol);
+      ownsAmbient = true;
     }
-  });
+  }
 
   /* ---------------- Window math ---------------- */
   function windowBounds(clip = st.clip, fullMode = st.fullMode) {
@@ -83,8 +82,9 @@ window.StillPlayer = (() => {
     const clipStart = Math.max(0, clip.startSec || 0);
     const srcDur = clip.sourceDurationSec || 0;
     const explicitEnd = clip.endSec != null && clip.endSec > clipStart ? clip.endSec : null;
-    const clipEnd = explicitEnd != null ? explicitEnd : srcDur;
-    const isExcerpt = clipStart > 0 || (explicitEnd != null && srcDur > 0 && explicitEnd < srcDur - 15);
+    const clipEnd = explicitEnd != null ? Math.min(explicitEnd, srcDur || explicitEnd) : srcDur;
+    // An explicit end is an excerpt unless we know it sits at the very end of the source
+    const isExcerpt = clipStart > 0 || (explicitEnd != null && (srcDur === 0 || explicitEnd < srcDur));
     if (fullMode || !isExcerpt) {
       const fullDur = srcDur || (clipEnd || clip.durationSec || 0);
       return { start: 0, end: fullDur, dur: fullDur, isExcerpt };
@@ -134,19 +134,19 @@ window.StillPlayer = (() => {
     if (ytPlayer && ytPlayer.setVolume) {
       try { ytPlayer.setVolume(100); } catch (_) {}
     }
-    if (window.StillBell && st.ambient && st.ambient !== 'none') {
+    if (ownsAmbient) {
       window.StillBell.setAmbientVolume(st.ambientVol);
     }
   }
 
-  function clearSleepTimer() {
+  function clearSleepTimer(restore = true) {
     clearInterval(sleepTimerId);
     sleepTimerId = null;
     sleepEndsAt = 0;
     sleepMode = 'off';
     st.sleepMode = 'off';
     st.sleepRemainingSec = 0;
-    restoreAudioLevels();
+    if (restore) restoreAudioLevels();
   }
 
   function setSleepTimer(mode) {
@@ -174,13 +174,14 @@ window.StillPlayer = (() => {
         if (ytPlayer && ytPlayer.setVolume && st.clip && st.clip.sourceType === 'youtube') {
           try { ytPlayer.setVolume(Math.round(frac * 100)); } catch (_) {}
         }
-        if (window.StillBell && st.ambient && st.ambient !== 'none') {
+        if (ownsAmbient) {
           window.StillBell.setAmbientVolume(Math.max(0.005, st.ambientVol * frac));
         }
       }
       if (rem <= 0) {
-        clearSleepTimer();
         pause();
+        clearSleepTimer(false);
+        setTimeout(restoreAudioLevels, 700);
       }
       emit();
     }, 500);
@@ -198,6 +199,10 @@ window.StillPlayer = (() => {
     try {
       navigator.mediaSession.metadata = null;
       navigator.mediaSession.playbackState = 'none';
+      navigator.mediaSession.setPositionState?.();
+      for (const action of ['play', 'pause', 'seekbackward', 'seekforward', 'seekto']) {
+        try { navigator.mediaSession.setActionHandler(action, null); } catch (_) {}
+      }
     } catch (_) {}
   }
 
@@ -218,8 +223,7 @@ window.StillPlayer = (() => {
       navigator.mediaSession.setActionHandler('seekforward', () => seekBy(15));
       navigator.mediaSession.setActionHandler('seekto', details => {
         if (details && typeof details.seekTime === 'number') {
-          const b = windowBounds();
-          seekTo(Math.max(0, details.seekTime - b.start));
+          seekTo(details.seekTime);
         }
       });
     } catch (_) {}
@@ -228,18 +232,34 @@ window.StillPlayer = (() => {
   function syncMediaPosition() {
     if (!('mediaSession' in navigator) || !navigator.mediaSession.setPositionState) return;
     if (!st.clip || st.clip.sourceType !== 'audio' || !audioEl) return;
-    const dur = audioEl.duration;
+    const bounds = windowBounds();
+    const dur = bounds.dur;
     if (!dur || !isFinite(dur) || dur <= 0) return;
     try {
       navigator.mediaSession.setPositionState({
         duration: dur,
         playbackRate: audioEl.playbackRate || 1,
-        position: Math.min(dur, Math.max(0, audioEl.currentTime || 0)),
+        position: Math.min(dur, Math.max(0, (audioEl.currentTime || 0) - bounds.start)),
       });
     } catch (_) {}
   }
 
   /* ---------------- Direct HTML5 Audio Engine ---------------- */
+  function readMediaDuration(seconds) {
+    if (!Number.isFinite(seconds) || seconds <= 0 || !st.clip) return;
+    const clip = st.clip;
+    if (!clip.custom && clip.sourceDurationSec) return;
+    const sourceSeconds = Math.round(seconds);
+    const changed = clip.sourceDurationSec !== sourceSeconds;
+    clip.sourceDurationSec = sourceSeconds;
+    const duration = windowBounds(clip, false).dur;
+    if (changed || clip.durationSec !== duration) {
+      clip.durationSec = duration;
+      if (clip.custom) window.StillStore.save();
+    }
+    st.durationSec = windowBounds().dur;
+  }
+
   function applyInitialAudioSeek() {
     if (!audioEl || !st.clip || st.clip.sourceType !== 'audio' || audioInitialSeekDone) return;
     const b = windowBounds();
@@ -266,10 +286,7 @@ window.StillPlayer = (() => {
 
     audioEl.addEventListener('loadedmetadata', () => {
       if (isStale()) return;
-      if (isFinite(audioEl.duration) && audioEl.duration > 0) {
-        if (!st.clip.sourceDurationSec) st.clip.sourceDurationSec = Math.round(audioEl.duration);
-        if (!st.clip.durationSec) st.clip.durationSec = Math.round(audioEl.duration);
-      }
+      readMediaDuration(audioEl.duration);
       const b = windowBounds();
       st.durationSec = b.dur || Math.round(audioEl.duration || 0);
       applyInitialAudioSeek();
@@ -286,7 +303,7 @@ window.StillPlayer = (() => {
     audioEl.addEventListener('durationchange', () => {
       if (isStale()) return;
       if (isFinite(audioEl.duration) && audioEl.duration > 0) {
-        if (!st.clip.sourceDurationSec) st.clip.sourceDurationSec = Math.round(audioEl.duration);
+        readMediaDuration(audioEl.duration);
         const b = windowBounds();
         if (b.dur > 0) st.durationSec = b.dur;
         syncMediaPosition();
@@ -296,22 +313,21 @@ window.StillPlayer = (() => {
 
     audioEl.addEventListener('playing', () => {
       if (isStale()) return;
-      st.status = 'playing';
+      setStatus('playing');
       st.errorMsg = '';
-      lastTickMs = performance.now();
+
       if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'playing';
-      if (st.ambient && st.ambient !== 'none' && window.StillBell) {
-        window.StillBell.startAmbient(st.ambient, st.ambientVol);
-      }
+      startOwnAmbient();
       syncMediaPosition();
       emit();
     });
 
     audioEl.addEventListener('pause', () => {
-      if (isStale()) return;
-      if (st.status !== 'ended' && st.status !== 'error') st.status = 'paused';
+      // A queued pause from the previous clip can arrive after load() switched clips
+      if (isStale() || !audioEl.paused || st.status === 'loading') return;
+      if (st.status !== 'ended' && st.status !== 'error') setStatus('paused');
       if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused';
-      if (window.StillBell) window.StillBell.stopAmbient(450);
+      stopOwnAmbient(450);
       if (window.StillStore && st.clip) {
         window.StillStore.markRecent(st.clip.id, st.currentSec);
       }
@@ -321,19 +337,13 @@ window.StillPlayer = (() => {
     audioEl.addEventListener('waiting', () => {
       if (isStale()) return;
       if (st.status === 'playing') {
-        st.status = 'loading';
+        setStatus('loading');
         emit();
       }
     });
 
     audioEl.addEventListener('timeupdate', () => {
       if (isStale()) return;
-      const nowMs = performance.now();
-      if (st.status === 'playing' && lastTickMs > 0) {
-        listenedSec += Math.min(2, Math.max(0, (nowMs - lastTickMs) / 1000));
-      }
-      lastTickMs = nowMs;
-
       const b = windowBounds();
       const rawT = audioEl.currentTime || 0;
       st.currentSec = Math.max(0, Math.min(b.dur || rawT, rawT - b.start));
@@ -355,9 +365,9 @@ window.StillPlayer = (() => {
 
     audioEl.addEventListener('error', () => {
       if (isStale()) return;
-      st.status = 'error';
+      setStatus('error');
       st.errorMsg = 'Could not stream this audio right now. Check connection or open the source link.';
-      if (window.StillBell) window.StillBell.stopAmbient(300);
+      stopOwnAmbient(300);
       emit();
     });
 
@@ -403,6 +413,7 @@ window.StillPlayer = (() => {
   }
 
   function destroyYtPlayer() {
+    clearTimeout(ytReadyTimer);
     stopYtPoll();
     if (ytPlayer) {
       try { ytPlayer.destroy(); } catch (_) {}
@@ -422,12 +433,6 @@ window.StillPlayer = (() => {
       try {
         const rawT = ytPlayer.getCurrentTime ? ytPlayer.getCurrentTime() : 0;
         const b = windowBounds();
-        const nowMs = performance.now();
-        if (lastTickMs > 0) {
-          listenedSec += Math.min(2, Math.max(0, (nowMs - lastTickMs) / 1000));
-        }
-        lastTickMs = nowMs;
-
         st.currentSec = Math.max(0, Math.min(b.dur || rawT, rawT - b.start));
         if (b.isExcerpt && !st.fullMode && b.end > b.start && rawT >= b.end - 0.35) {
           stopYtPoll();
@@ -448,7 +453,7 @@ window.StillPlayer = (() => {
     mountDiv.id = 'yt-iframe-target';
     host.appendChild(mountDiv);
 
-    st.status = 'loading';
+    setStatus('loading');
     autoStartWanted = !!autoStart;
     emit();
 
@@ -457,7 +462,7 @@ window.StillPlayer = (() => {
       YT = await loadYouTubeAPI();
     } catch (err) {
       if (seq !== loadSeq) return;
-      st.status = 'error';
+      setStatus('error');
       st.errorMsg = err.message || 'YouTube is unavailable offline.';
       emit();
       return;
@@ -469,6 +474,7 @@ window.StillPlayer = (() => {
     const playerVars = {
       enablejsapi: 1,
       origin: location.origin,
+      hl: clip.language || 'en',
       playsinline: 1,
       rel: 0,
       modestbranding: 1,
@@ -481,6 +487,12 @@ window.StillPlayer = (() => {
       playerVars.end = Math.ceil(b.end);
     }
 
+    ytReadyTimer = setTimeout(() => {
+      if (seq !== loadSeq) return;
+      setStatus('error');
+      st.errorMsg = 'YouTube didn’t respond. Retry or open the recording at its source.';
+      emit();
+    }, 15000);
     ytPlayer = new YT.Player('yt-iframe-target', {
       host: 'https://www.youtube-nocookie.com',
       videoId: clip.videoId,
@@ -490,17 +502,15 @@ window.StillPlayer = (() => {
       events: {
         onReady: e => {
           if (seq !== loadSeq) return;
+          clearTimeout(ytReadyTimer);
           try {
             const d = e.target.getDuration();
-            if (d && d > 0 && !clip.sourceDurationSec) {
-              clip.sourceDurationSec = Math.round(d);
-              st.durationSec = windowBounds(clip, st.fullMode).dur;
-            }
+            readMediaDuration(d);
             if (st.playbackRate !== 1 && e.target.setPlaybackRate) {
               e.target.setPlaybackRate(st.playbackRate);
             }
           } catch (_) {}
-          st.status = 'paused';
+          setStatus('paused');
           if (autoStartWanted) {
             try { e.target.playVideo(); } catch (_) {}
           }
@@ -510,28 +520,25 @@ window.StillPlayer = (() => {
           if (seq !== loadSeq) return;
           const S = YT.PlayerState;
           if (e.data === S.PLAYING) {
-            st.status = 'playing';
+            readMediaDuration(e.target.getDuration());
+            setStatus('playing');
             st.errorMsg = '';
-            lastTickMs = performance.now();
-            acquireWakeLock();
+
             scheduleAutoDim();
             startYtPoll(seq);
-            if (st.ambient && st.ambient !== 'none' && window.StillBell) {
-              window.StillBell.startAmbient(st.ambient, st.ambientVol);
-            }
+            startOwnAmbient();
             emit();
           } else if (e.data === S.PAUSED) {
             stopYtPoll();
-            if (st.status !== 'ended') st.status = 'paused';
+            if (st.status !== 'ended') setStatus('paused');
             clearAutoDim();
-            releaseWakeLock();
-            if (window.StillBell) window.StillBell.stopAmbient(450);
+            stopOwnAmbient(450);
             if (window.StillStore && st.clip) {
               window.StillStore.markRecent(st.clip.id, st.currentSec);
             }
             emit();
           } else if (e.data === S.BUFFERING) {
-            st.status = 'loading';
+            setStatus('loading');
             emit();
           } else if (e.data === S.ENDED) {
             stopYtPoll();
@@ -540,11 +547,12 @@ window.StillPlayer = (() => {
         },
         onError: e => {
           if (seq !== loadSeq) return;
+          clearTimeout(ytReadyTimer);
           stopYtPoll();
+          stopOwnAmbient(300);
           const code = e && e.data;
-          st.status = 'error';
+          setStatus('error');
           clearAutoDim();
-          releaseWakeLock();
           if (code === 101 || code === 150) {
             st.errorMsg = 'This video disabled embedded playback. Tap "Open source" below.';
           } else if (code === 100) {
@@ -568,12 +576,11 @@ window.StillPlayer = (() => {
     clearAutoDim();
     clearSleepTimer();
     stopYtPoll();
-    releaseWakeLock();
     st.dimmed = false;
-    st.status = 'ended';
+    setStatus('ended');
     st.currentSec = st.durationSec;
     if (window.StillBell) {
-      window.StillBell.stopAmbient(800);
+      stopOwnAmbient(800);
       const settings = window.StillStore && window.StillStore.state.settings;
       if (!silentSleepEnd && (!settings || settings.clipClosingBell)) {
         window.StillBell.strikeEnd(settings ? settings.bellTone : 'bowl', 0.48);
@@ -582,13 +589,13 @@ window.StillPlayer = (() => {
     let logged = null;
     if (!loggedThisClip && st.clip && window.StillStore) {
       loggedThisClip = true;
-      const minsSec = Math.max(60, Math.round(Math.max(listenedSec, st.durationSec * 0.85)));
+      const seconds = Math.max(60, Math.round(listenedSec));
       logged = window.StillStore.logSession({
         clipId: st.clip.id,
         title: st.clip.title,
         speaker: st.clip.speaker,
         speakerId: st.clip.speakerId,
-        durationSec: minsSec,
+        durationSec: seconds,
         mode: 'clip',
       });
     }
@@ -611,13 +618,12 @@ window.StillPlayer = (() => {
 
     clearAutoDim();
     clearSleepTimer();
-    releaseWakeLock();
     if (audioEl) {
       audioEl.pause();
       audioEl.volume = 1;
     }
     destroyYtPlayer();
-    if (window.StillBell) window.StillBell.stopAmbient(250);
+    stopOwnAmbient(250);
 
     st.clip = clip;
     st.fullMode = false;
@@ -627,10 +633,10 @@ window.StillPlayer = (() => {
     st.playbackRate = window.StillStore ? (window.StillStore.state.settings.playbackRate || 1) : 1;
     const b = windowBounds(clip, false);
     st.durationSec = b.dur;
-    st.status = 'loading';
+    setStatus('loading');
     autoStartWanted = !!autoPlay;
     listenedSec = 0;
-    lastTickMs = 0;
+
     loggedThisClip = false;
 
     if (window.StillStore) window.StillStore.markRecent(clip.id, 0);
@@ -647,13 +653,13 @@ window.StillPlayer = (() => {
         if (p && typeof p.catch === 'function') {
           p.catch(() => {
             if (seq === loadSeq && st.status === 'loading') {
-              st.status = 'paused';
+              setStatus('paused');
               emit();
             }
           });
         }
       } else {
-        st.status = 'paused';
+        setStatus('paused');
         emit();
       }
     } else if (clip.sourceType === 'youtube') {
@@ -669,6 +675,7 @@ window.StillPlayer = (() => {
     if (st.status === 'ended') {
       seekTo(0);
       loggedThisClip = false;
+      listenedSec = 0;
     }
     if (st.clip.sourceType === 'audio' && audioEl) {
       const b = windowBounds();
@@ -679,14 +686,14 @@ window.StillPlayer = (() => {
           }
         }
       } catch (_) {}
-      st.status = 'loading';
+      setStatus('loading');
       emit();
       const seq = loadSeq;
       const p = audioEl.play();
       if (p && p.catch) {
         p.catch(() => {
           if (seq === loadSeq) {
-            st.status = 'paused';
+            setStatus('paused');
             emit();
           }
         });
@@ -705,14 +712,13 @@ window.StillPlayer = (() => {
     autoStartWanted = false;
     clearAutoDim();
     stopYtPoll();
-    releaseWakeLock();
     if (st.clip.sourceType === 'audio' && audioEl) {
       audioEl.pause();
     } else if (st.clip.sourceType === 'youtube' && ytPlayer && ytPlayer.pauseVideo) {
       try { ytPlayer.pauseVideo(); } catch (_) {}
     }
-    if (window.StillBell) window.StillBell.stopAmbient(400);
-    if (st.status !== 'ended' && st.status !== 'error') st.status = 'paused';
+    stopOwnAmbient(400);
+    if (st.status !== 'ended' && st.status !== 'error') setStatus('paused');
     emit();
   }
 
@@ -790,8 +796,8 @@ window.StillPlayer = (() => {
     st.ambient = type;
     st.ambientVol = vol;
     if (st.status === 'playing' && window.StillBell) {
-      if (type === 'none') window.StillBell.stopAmbient(400);
-      else window.StillBell.startAmbient(type, vol);
+      if (type === 'none') stopOwnAmbient(400);
+      else startOwnAmbient();
     }
     emit();
   }
@@ -802,9 +808,7 @@ window.StillPlayer = (() => {
     if (loggedThisClip) return { alreadyLogged: true };
     if (window.StillStore) {
       loggedThisClip = true;
-      // Credit actual listened/scrubbed time (min 60s), never blindly full 45 min if ended at 1 min
-      const rawSec = Math.max(listenedSec, st.currentSec);
-      const sec = Math.max(60, Math.round(rawSec > 10 ? rawSec : Math.min(st.durationSec || 60, 300)));
+      const sec = Math.max(60, Math.round(listenedSec));
       return window.StillStore.logSession({
         clipId: st.clip.id,
         title: st.clip.title,
@@ -824,7 +828,6 @@ window.StillPlayer = (() => {
     clearAutoDim();
     clearSleepTimer();
     stopYtPoll();
-    releaseWakeLock();
     clearMediaSession();
     destroyYtPlayer();
     if (audioEl) {
@@ -832,9 +835,9 @@ window.StillPlayer = (() => {
       audioEl.removeAttribute('src');
       audioEl.load();
     }
-    if (window.StillBell) window.StillBell.stopAmbient(250);
+    stopOwnAmbient(250);
     st.clip = null;
-    st.status = 'idle';
+    setStatus('idle');
     st.dimmed = false;
     st.errorMsg = '';
     emit();

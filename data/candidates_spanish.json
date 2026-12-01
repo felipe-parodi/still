@@ -1,0 +1,886 @@
+[
+  {
+    "id": "gonzalo-brito-pausa-consciente",
+    "speakerId": "gonzalo-brito",
+    "language": "es",
+    "title": "Pausa consciente",
+    "practice": "reset",
+    "description": "Brito guides a short pause between activities.",
+    "sourceType": "audio",
+    "sourceName": "Cultivar la Mente",
+    "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+    "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2020/06/gonzalo-brito-pausa-consciente-de-5-minutos.mp3",
+    "durationSec": 322,
+    "guidanceLevel": "guided",
+    "moods": [
+      "reset",
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "gonzalo-brito-atencion-plena-a-la-respiracion",
+    "speakerId": "gonzalo-brito",
+    "language": "es",
+    "title": "Atención plena a la respiración",
+    "practice": "breath",
+    "description": "A seated practice with the breath as the object of attention.",
+    "sourceType": "audio",
+    "sourceName": "Cultivar la Mente",
+    "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+    "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2016/06/Atenci%C3%B3n-plena-a-la-respiraci%C3%B3n-de-10-minutos.mp3",
+    "durationSec": 600,
+    "guidanceLevel": "guided",
+    "moods": [
+      "breath",
+      "focus"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "gonzalo-brito-practica-breve-de-autocompasion",
+    "speakerId": "gonzalo-brito",
+    "language": "es",
+    "title": "Práctica breve de autocompasión",
+    "practice": "metta",
+    "description": "Bring a difficult moment to mind and practice meeting yourself with kindness.",
+    "sourceType": "audio",
+    "sourceName": "Cultivar la Mente",
+    "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+    "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2020/04/Pr%C3%A1ctica-breve-de-autocompasi%C3%B3n.mp3",
+    "durationSec": 571,
+    "guidanceLevel": "guided",
+    "moods": [
+      "kindness",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "gonzalo-brito-meditacion-para-cultivar-el-perdon",
+    "speakerId": "gonzalo-brito",
+    "language": "es",
+    "title": "Meditación para cultivar el perdón",
+    "practice": "metta",
+    "description": "A guided sit on what it feels like to offer forgiveness.",
+    "sourceType": "audio",
+    "sourceName": "Cultivar la Mente",
+    "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+    "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2015/12/Meditaci%C3%B3n-para-cultivar-el-perd%C3%B3n.mp3",
+    "durationSec": 1250,
+    "guidanceLevel": "guided",
+    "moods": [
+      "kindness",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "gonzalo-brito-calidez-y-espaciosidad",
+    "speakerId": "gonzalo-brito",
+    "language": "es",
+    "title": "Calidez y espaciosidad",
+    "practice": "non-dual",
+    "description": "Brito invites attention to awareness itself, with an emphasis on warmth.",
+    "sourceType": "audio",
+    "sourceName": "Cultivar la Mente",
+    "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+    "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2025/03/Calidez-y-Espaciosidad-conciencia-de-la-conciencia.mp3",
+    "durationSec": 2339,
+    "guidanceLevel": "guided",
+    "moods": [
+      "inquiry",
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "gonzalo-brito-interdependencia-y-gratitud",
+    "speakerId": "gonzalo-brito",
+    "language": "es",
+    "title": "Interdependencia y gratitud",
+    "practice": "guided",
+    "description": "A guided contemplation of the lives and circumstances that sustain us.",
+    "sourceType": "audio",
+    "sourceName": "Cultivar la Mente",
+    "sourceUrl": "https://cultivarlamente.com/meditaciones-guiadas/",
+    "audioUrl": "https://cultivarlamente.com/wp-content/uploads/2020/12/Interdependencia-y-Gratitud-La-Cigarra.mp3",
+    "durationSec": 2461,
+    "guidanceLevel": "guided",
+    "moods": [
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "andrea-castillo-la-condicionalidad",
+    "speakerId": "andrea-castillo",
+    "language": "es",
+    "title": "La condicionalidad",
+    "practice": "talk",
+    "description": "Castillo considers how one experience sets the conditions for another.",
+    "sourceType": "audio",
+    "sourceName": "AudioDharma",
+    "sourceUrl": "https://www.audiodharma.org/talks/26144",
+    "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/26144/20260822-andrea_castillo-imc-la_condicionalidad.mp3",
+    "durationSec": 2148,
+    "guidanceLevel": "talk",
+    "moods": [
+      "reflection",
+      "perspective"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "andrea-castillo-metta-compasion-y-felicidad-compartida",
+    "speakerId": "andrea-castillo",
+    "language": "es",
+    "title": "Metta, compasión y felicidad compartida",
+    "practice": "metta",
+    "description": "A retreat session on goodwill, compassion, and taking joy in another person’s happiness.",
+    "sourceType": "audio",
+    "sourceName": "AudioDharma",
+    "sourceUrl": "https://www.audiodharma.org/talks/25882",
+    "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25882/20260716-unknown-irc-retreat_talk_7_16_2026_9_31_18_pm.mp3",
+    "durationSec": 1824,
+    "guidanceLevel": "guided",
+    "moods": [
+      "kindness",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "andrea-castillo-metta-para-una-persona-neutral",
+    "speakerId": "andrea-castillo",
+    "language": "es",
+    "title": "Metta para una persona neutral",
+    "practice": "metta",
+    "description": "Extend goodwill to someone you scarcely notice, then to someone you find difficult.",
+    "sourceType": "audio",
+    "sourceName": "AudioDharma",
+    "sourceUrl": "https://www.audiodharma.org/talks/25867",
+    "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25867/20260714-unknown-irc-retreat_talk_7_14_2026_9_25_52_pm.mp3",
+    "durationSec": 1472,
+    "guidanceLevel": "guided",
+    "moods": [
+      "kindness",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "andrea-castillo-sati-de-la-respiracion",
+    "speakerId": "andrea-castillo",
+    "language": "es",
+    "title": "Sati de la respiración",
+    "practice": "breath",
+    "description": "Morning retreat instructions on mindfulness of breathing.",
+    "sourceType": "audio",
+    "sourceName": "AudioDharma",
+    "sourceUrl": "https://www.audiodharma.org/talks/25859",
+    "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25859/20260714-unknown-irc-retreat_talk_7_14_2026_9_17_49_am.mp3",
+    "durationSec": 2812,
+    "guidanceLevel": "guided",
+    "moods": [
+      "breath",
+      "focus"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "enrique-martinez-lozano-rueda-de-la-consciencia-introduccion",
+    "speakerId": "enrique-martinez-lozano",
+    "language": "es",
+    "title": "Rueda de la consciencia: introducción",
+    "practice": "talk",
+    "description": "An introduction to the wheel of awareness before the guided practice.",
+    "sourceType": "audio",
+    "sourceName": "Enrique Martínez Lozano",
+    "sourceUrl": "https://www.enriquemartinezlozano.com/audios-nuevos/",
+    "audioUrl": "https://dl.dropboxusercontent.com/s/citdxmiwizvausl/05.%20Rueda%20de%20la%20consciencia%20%28Introd%29.MP3",
+    "durationSec": 434,
+    "guidanceLevel": "talk",
+    "moods": [
+      "reflection",
+      "perspective"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "enrique-martinez-lozano-rueda-de-la-consciencia",
+    "speakerId": "enrique-martinez-lozano",
+    "language": "es",
+    "title": "Rueda de la consciencia",
+    "practice": "guided",
+    "description": "Martínez Lozano guides the wheel of awareness exercise.",
+    "sourceType": "audio",
+    "sourceName": "Enrique Martínez Lozano",
+    "sourceUrl": "https://www.enriquemartinezlozano.com/audios-nuevos/",
+    "audioUrl": "https://dl.dropboxusercontent.com/s/wom4gscd718b704/06.%20Rueda%20de%20la%20consciencia%20%28Gu%C3%ADa%29.MP3",
+    "durationSec": 1046,
+    "guidanceLevel": "guided",
+    "moods": [
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "enrique-martinez-lozano-despertar-introduccion",
+    "speakerId": "enrique-martinez-lozano",
+    "language": "es",
+    "title": "Despertar: introducción",
+    "practice": "talk",
+    "description": "A short introduction to what waking up means in contemplative practice.",
+    "sourceType": "audio",
+    "sourceName": "Enrique Martínez Lozano",
+    "sourceUrl": "https://www.enriquemartinezlozano.com/audios-nuevos/",
+    "audioUrl": "https://dl.dropbox.com/s/mxjmkjianzgxlmt/03.despertar.introduccion.mp3",
+    "durationSec": 320,
+    "guidanceLevel": "talk",
+    "moods": [
+      "reflection",
+      "perspective"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "enrique-martinez-lozano-despertar",
+    "speakerId": "enrique-martinez-lozano",
+    "language": "es",
+    "title": "Despertar",
+    "practice": "non-dual",
+    "description": "A guided practice on waking up to present experience.",
+    "sourceType": "audio",
+    "sourceName": "Enrique Martínez Lozano",
+    "sourceUrl": "https://www.enriquemartinezlozano.com/audios-nuevos/",
+    "audioUrl": "https://www.dropbox.com/scl/fi/yin9gershrj2ndk3t065x/04.despertar.guia.mp3?rlkey=618q1nqnkxf5brxu7skta1prv&raw=1",
+    "durationSec": 1392,
+    "guidanceLevel": "guided",
+    "moods": [
+      "inquiry",
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "enrique-martinez-lozano-practica-integral",
+    "speakerId": "enrique-martinez-lozano",
+    "language": "es",
+    "title": "Práctica integral",
+    "practice": "guided",
+    "description": "A seated practice from Martínez Lozano’s collection of retreat recordings.",
+    "sourceType": "audio",
+    "sourceName": "Enrique Martínez Lozano",
+    "sourceUrl": "https://www.enriquemartinezlozano.com/audios-nuevos/",
+    "audioUrl": "https://www.dropbox.com/scl/fi/wmvwmvejzlzq5cxks6xwp/02.integral.guia.mp3?rlkey=sljpxlilqjxuwfjgjqo0y3ixo&raw=1",
+    "durationSec": 963,
+    "guidanceLevel": "guided",
+    "moods": [
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "guillermo-myro-escaneo-corporal",
+    "speakerId": "guillermo-myro",
+    "language": "es",
+    "title": "Escaneo corporal",
+    "practice": "body-scan",
+    "description": "Myro guides a full-length body scan from his mindfulness-based stress reduction course.",
+    "sourceType": "audio",
+    "sourceName": "Experiencing Mindfulness",
+    "sourceUrl": "https://ismindfulness.com/audios/",
+    "audioUrl": "https://ismindfulness.com/wp-content/uploads/2026/08/01.-BODY-SCAN.mp3",
+    "durationSec": 2572,
+    "guidanceLevel": "guided",
+    "moods": [
+      "body-scan",
+      "calm"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "guillermo-myro-bondad-amorosa-para-un-ser-querido",
+    "speakerId": "guillermo-myro",
+    "language": "es",
+    "title": "Bondad amorosa para un ser querido",
+    "practice": "metta",
+    "description": "Practice wishing someone you love well.",
+    "sourceType": "audio",
+    "sourceName": "Experiencing Mindfulness",
+    "sourceUrl": "https://ismindfulness.com/audios/",
+    "audioUrl": "https://ismindfulness.com/wp-content/uploads/2026/08/Bondad-amorosa-para-un-ser-querido.mp3",
+    "durationSec": 830,
+    "guidanceLevel": "guided",
+    "moods": [
+      "kindness",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "guillermo-myro-bondad-amorosa-para-uno-mismo",
+    "speakerId": "guillermo-myro",
+    "language": "es",
+    "title": "Bondad amorosa para uno mismo",
+    "practice": "metta",
+    "description": "Direct the same goodwill you might offer someone else toward yourself.",
+    "sourceType": "audio",
+    "sourceName": "Experiencing Mindfulness",
+    "sourceUrl": "https://ismindfulness.com/audios/",
+    "audioUrl": "https://ismindfulness.com/wp-content/uploads/2026/08/Bondad-amorosa-para-uno-mismo.mp3",
+    "durationSec": 1034,
+    "guidanceLevel": "guided",
+    "moods": [
+      "kindness",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "guillermo-myro-atencion-a-la-respiracion",
+    "speakerId": "guillermo-myro",
+    "language": "es",
+    "title": "Atención a la respiración",
+    "practice": "breath",
+    "description": "Follow the sensations of breathing with Myro’s guidance.",
+    "sourceType": "audio",
+    "sourceName": "Experiencing Mindfulness",
+    "sourceUrl": "https://ismindfulness.com/audios/",
+    "audioUrl": "https://ismindfulness.com/wp-content/uploads/2026/08/Atencion-a-la-respiracion-.mp3",
+    "durationSec": 641,
+    "guidanceLevel": "guided",
+    "moods": [
+      "breath",
+      "focus"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "dharmakirti-zuazquita-tres-minutos-amables",
+    "speakerId": "dharmakirti-zuazquita",
+    "language": "es",
+    "title": "Tres minutos amables",
+    "practice": "reset",
+    "description": "A three-minute pause to notice sensations, feelings, and thoughts with kindness.",
+    "sourceType": "audio",
+    "sourceName": "respiraVida Breathworks",
+    "sourceUrl": "https://respiravida.info/tres-ma/",
+    "audioUrl": "https://respiravida.info/wp-content/uploads/2026/08/3ma64.mp3",
+    "durationSec": 180,
+    "guidanceLevel": "guided",
+    "moods": [
+      "reset",
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "dharmakirti-zuazquita-tres-minutos-de-autocompasion",
+    "speakerId": "dharmakirti-zuazquita",
+    "language": "es",
+    "title": "Tres minutos de autocompasión",
+    "practice": "metta",
+    "description": "Zuazquita guides a moment of self-compassion when something feels difficult.",
+    "sourceType": "audio",
+    "sourceName": "respiraVida Breathworks",
+    "sourceUrl": "https://respiravida.info/3mac/",
+    "audioUrl": "https://respiravida.info/wp-content/uploads/2026/08/3MAC-Respira-Vida-Breathworks.mp3",
+    "durationSec": 256,
+    "guidanceLevel": "guided",
+    "moods": [
+      "kindness",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "mariana-ampudia-meditacion-con-sonido",
+    "speakerId": "mariana-ampudia",
+    "language": "es",
+    "title": "Meditación con sonido",
+    "practice": "guided",
+    "description": "Ampudia uses the sounds around the listener as the starting point for a short sit.",
+    "sourceType": "audio",
+    "sourceName": "UC San Diego Center for Mindfulness",
+    "sourceUrl": "https://cih.ucsd.edu/mindfulness/guided-audio",
+    "audioUrl": "https://cih.ucsd.edu/sites/default/files/2026-09/sound-meditation-mariana.mp3",
+    "durationSec": 271,
+    "guidanceLevel": "guided",
+    "moods": [
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "zayda-vallejo-escaneo-corporal",
+    "speakerId": "zayda-vallejo",
+    "language": "es",
+    "title": "Escaneo corporal",
+    "practice": "body-scan",
+    "description": "A full-length body scan from the UC San Diego Center for Mindfulness collection.",
+    "sourceType": "audio",
+    "sourceName": "UC San Diego Center for Mindfulness",
+    "sourceUrl": "https://cih.ucsd.edu/mindfulness/guided-audio",
+    "audioUrl": "https://cih.ucsd.edu/sites/default/files/2026-09/39-min-body-scan-escaneo-corporal-zayda-vallejo.m4a",
+    "durationSec": 2352,
+    "guidanceLevel": "guided",
+    "moods": [
+      "body-scan",
+      "calm"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "zayda-vallejo-amor-incondicional-practica-breve",
+    "speakerId": "zayda-vallejo",
+    "language": "es",
+    "title": "Amor incondicional: práctica breve",
+    "practice": "metta",
+    "description": "A short loving-kindness practice in Vallejo’s voice.",
+    "sourceType": "audio",
+    "sourceName": "UC San Diego Center for Mindfulness",
+    "sourceUrl": "https://cih.ucsd.edu/mindfulness/guided-audio",
+    "audioUrl": "https://cih.ucsd.edu/sites/default/files/2026-09/8-min-loving-kindness-amor-incondicional-zayda-vallejo.m4a",
+    "durationSec": 488,
+    "guidanceLevel": "guided",
+    "moods": [
+      "kindness",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "zayda-vallejo-amor-incondicional",
+    "speakerId": "zayda-vallejo",
+    "language": "es",
+    "title": "Amor incondicional",
+    "practice": "metta",
+    "description": "A longer sit with time to stay with each wish of goodwill.",
+    "sourceType": "audio",
+    "sourceName": "UC San Diego Center for Mindfulness",
+    "sourceUrl": "https://cih.ucsd.edu/mindfulness/guided-audio",
+    "audioUrl": "https://cih.ucsd.edu/sites/default/files/2026-09/21-min-loving-kindness-amor-incondicional-zayda-vallejo.m4a",
+    "durationSec": 1272,
+    "guidanceLevel": "guided",
+    "moods": [
+      "kindness",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "david-lorey-atencion-plena-del-cuerpo",
+    "speakerId": "david-lorey",
+    "language": "es",
+    "title": "Atención plena del cuerpo",
+    "practice": "body-scan",
+    "description": "Morning retreat instructions on using the body as the starting point for mindfulness.",
+    "sourceType": "audio",
+    "sourceName": "AudioDharma",
+    "sourceUrl": "https://www.audiodharma.org/talks/25852",
+    "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25852/20260713-unknown-irc-retreat_talk_7_13_2026_9_12_21_am.mp3",
+    "durationSec": 2298,
+    "guidanceLevel": "guided",
+    "moods": [
+      "body-scan",
+      "calm"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "david-lorey-refugio-en-el-dharma",
+    "speakerId": "david-lorey",
+    "language": "es",
+    "title": "Refugio en el Dharma",
+    "practice": "talk",
+    "description": "A retreat talk on what it means to take refuge in the Buddhist teachings.",
+    "sourceType": "audio",
+    "sourceName": "AudioDharma",
+    "sourceUrl": "https://www.audiodharma.org/talks/25862",
+    "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25862/20260714-unknown-irc-retreat_talk_7_14_2026_4_41_56_pm.mp3",
+    "durationSec": 2363,
+    "guidanceLevel": "talk",
+    "moods": [
+      "reflection",
+      "perspective"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "david-lorey-sati-de-las-emociones",
+    "speakerId": "david-lorey",
+    "language": "es",
+    "title": "Sati de las emociones",
+    "practice": "guided",
+    "description": "Lorey guides the morning practice of bringing mindfulness to emotions.",
+    "sourceType": "audio",
+    "sourceName": "AudioDharma",
+    "sourceUrl": "https://www.audiodharma.org/talks/25870",
+    "audioUrl": "https://audiodharma.us-east-1.linodeobjects.com/talks/25870/20260715-unknown-irc-retreat_talk_7_15_2026_9_15_56_am.mp3",
+    "durationSec": 2543,
+    "guidanceLevel": "guided",
+    "moods": [
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "pablo-dors-la-meditacion-y-el-autoconocimiento",
+    "speakerId": "pablo-dors",
+    "language": "es",
+    "title": "La meditación y el autoconocimiento",
+    "practice": "talk",
+    "description": "D’Ors describes what becomes apparent when he sits with distraction and silence.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · AprendemosJuntos",
+    "sourceUrl": "https://www.youtube.com/watch?v=pG7mMRYTP6Q",
+    "videoId": "pG7mMRYTP6Q",
+    "thumbnail": "https://i.ytimg.com/vi/pG7mMRYTP6Q/hqdefault.jpg",
+    "durationSec": 365,
+    "guidanceLevel": "talk",
+    "moods": [
+      "reflection",
+      "perspective"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "pablo-dors-escuchar-con-atencion",
+    "speakerId": "pablo-dors",
+    "language": "es",
+    "title": "Escuchar con atención",
+    "practice": "talk",
+    "description": "Three ways of teaching children to listen, from a conversation with Aprendemos Juntos.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · AprendemosJuntos",
+    "sourceUrl": "https://www.youtube.com/watch?v=zgmf-viM3II",
+    "videoId": "zgmf-viM3II",
+    "thumbnail": "https://i.ytimg.com/vi/zgmf-viM3II/hqdefault.jpg",
+    "durationSec": 349,
+    "guidanceLevel": "talk",
+    "moods": [
+      "reflection",
+      "perspective"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "pablo-dors-el-ejercicio-lento-de-lo-cotidiano",
+    "speakerId": "pablo-dors",
+    "language": "es",
+    "title": "El ejercicio lento de lo cotidiano",
+    "practice": "talk",
+    "description": "The Aprendemos Juntos podcast conversation on silence, attention, and daily practice.",
+    "sourceType": "audio",
+    "sourceName": "BBVA Aprendemos Juntos",
+    "sourceUrl": "https://podcast.ausha.co/bbva-aprendemos-juntos/pablo-d-ors-la-meditacion-es-un-camino-radical-para-el-autoconocimiento",
+    "audioUrl": "https://audio.ausha.co/31VnVuGYQ0RL.mp3?t=1794837533",
+    "durationSec": 3482,
+    "guidanceLevel": "talk",
+    "moods": [
+      "reflection",
+      "perspective"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "monica-cavalle-la-raiz-sapiencial-de-la-filosofia",
+    "speakerId": "monica-cavalle",
+    "language": "es",
+    "title": "La raíz sapiencial de la filosofía",
+    "practice": "talk",
+    "description": "Cavallé traces a view of philosophy as a practice shared across Eastern and Western traditions.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Ecocentro Ecosofía",
+    "sourceUrl": "https://www.youtube.com/watch?v=G6OewbRrKX8",
+    "videoId": "G6OewbRrKX8",
+    "thumbnail": "https://i.ytimg.com/vi/G6OewbRrKX8/hqdefault.jpg",
+    "durationSec": 2388,
+    "guidanceLevel": "talk",
+    "moods": [
+      "reflection",
+      "perspective"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "monica-cavalle-el-autoconocimiento",
+    "speakerId": "monica-cavalle",
+    "language": "es",
+    "title": "El autoconocimiento",
+    "practice": "non-dual",
+    "description": "In conversation with Javier Esteban, Cavallé examines the feeling of separateness and the possibility of seeing through it.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Televisión Consciente",
+    "sourceUrl": "https://www.youtube.com/watch?v=LY-psiE2oDo",
+    "videoId": "LY-psiE2oDo",
+    "thumbnail": "https://i.ytimg.com/vi/LY-psiE2oDo/hqdefault.jpg",
+    "durationSec": 3970,
+    "guidanceLevel": "contemplation",
+    "moods": [
+      "inquiry",
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "dario-sztajnszrajber-filosofia-para-todos",
+    "speakerId": "dario-sztajnszrajber",
+    "language": "es",
+    "title": "Filosofía para todos",
+    "practice": "wonder",
+    "description": "Sztajnszrajber asks what philosophy is for, and what we assume when we ask for its use.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · TEDx Talks",
+    "sourceUrl": "https://www.youtube.com/watch?v=5pMuisIc08k",
+    "videoId": "5pMuisIc08k",
+    "thumbnail": "https://i.ytimg.com/vi/5pMuisIc08k/hqdefault.jpg",
+    "durationSec": 929,
+    "guidanceLevel": "contemplation",
+    "moods": [
+      "wonder",
+      "inquiry"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "claudio-naranjo-meditacion-guiada",
+    "speakerId": "claudio-naranjo",
+    "language": "es",
+    "title": "Meditación guiada",
+    "practice": "guided",
+    "description": "A short sit in Naranjo’s voice, preserved by his foundation.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Fundación Claudio Naranjo",
+    "sourceUrl": "https://www.youtube.com/watch?v=wWIvw_crpw8",
+    "videoId": "wWIvw_crpw8",
+    "thumbnail": "https://i.ytimg.com/vi/wWIvw_crpw8/hqdefault.jpg",
+    "durationSec": 734,
+    "guidanceLevel": "guided",
+    "moods": [
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "claudio-naranjo-aqui-y-ahora",
+    "speakerId": "claudio-naranjo",
+    "language": "es",
+    "title": "Aquí y ahora",
+    "practice": "guided",
+    "description": "Naranjo guides a practice of staying with what is happening now.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Fundación Claudio Naranjo",
+    "sourceUrl": "https://www.youtube.com/watch?v=IFW_7IS7-ZQ",
+    "videoId": "IFW_7IS7-ZQ",
+    "thumbnail": "https://i.ytimg.com/vi/IFW_7IS7-ZQ/hqdefault.jpg",
+    "durationSec": 2232,
+    "guidanceLevel": "guided",
+    "moods": [
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "vicente-simon-meditacion-de-la-respiracion",
+    "speakerId": "vicente-simon",
+    "language": "es",
+    "title": "Meditación de la respiración",
+    "practice": "breath",
+    "description": "Simón guides attention back to the breath in a practice from Mindfulness y compasión.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Vicente Simón",
+    "sourceUrl": "https://www.youtube.com/watch?v=rOa0EYX0pgE",
+    "videoId": "rOa0EYX0pgE",
+    "thumbnail": "https://i.ytimg.com/vi/rOa0EYX0pgE/hqdefault.jpg",
+    "durationSec": 665,
+    "guidanceLevel": "guided",
+    "moods": [
+      "breath",
+      "focus"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "javier-garcia-campayo-aprende-a-meditar",
+    "speakerId": "javier-garcia-campayo",
+    "language": "es",
+    "title": "Aprende a meditar",
+    "practice": "guided",
+    "description": "García Campayo takes his interviewer through a brief meditation during an episode of Sobre La Cuerda.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Sobre La Cuerda",
+    "sourceUrl": "https://www.youtube.com/watch?v=Gr6mDbBd7m0",
+    "videoId": "Gr6mDbBd7m0",
+    "thumbnail": "https://i.ytimg.com/vi/Gr6mDbBd7m0/hqdefault.jpg",
+    "durationSec": 436,
+    "guidanceLevel": "guided",
+    "moods": [
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "gerardo-abboud-la-sabiduria-del-budismo-tibetano",
+    "speakerId": "gerardo-abboud",
+    "language": "es",
+    "title": "La sabiduría del budismo tibetano",
+    "practice": "talk",
+    "description": "Abboud discusses Tibetan Buddhist practice with Mar Delgado for Editorial Sukha.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Editorial Sukha",
+    "sourceUrl": "https://www.youtube.com/watch?v=nd7PFBIvlfk",
+    "videoId": "nd7PFBIvlfk",
+    "thumbnail": "https://i.ytimg.com/vi/nd7PFBIvlfk/hqdefault.jpg",
+    "durationSec": 3833,
+    "guidanceLevel": "talk",
+    "moods": [
+      "reflection",
+      "perspective"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "ramiro-calle-metta-bhavana",
+    "speakerId": "ramiro-calle",
+    "language": "es",
+    "title": "Metta bhavana",
+    "practice": "metta",
+    "description": "Calle guides a loving-kindness meditation at the Encuentros Eleusinos gathering in Miraflores.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Encuentros Eleusinos",
+    "sourceUrl": "https://www.youtube.com/watch?v=4sINegLwG_Y",
+    "videoId": "4sINegLwG_Y",
+    "thumbnail": "https://i.ytimg.com/vi/4sINegLwG_Y/hqdefault.jpg",
+    "durationSec": 1662,
+    "guidanceLevel": "guided",
+    "moods": [
+      "kindness",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "miriam-omnyrium-yoga-nidra-para-empezar",
+    "speakerId": "miriam-omnyrium",
+    "language": "es",
+    "title": "Yoga nidra para empezar",
+    "practice": "sleep-nsdr",
+    "description": "A beginner’s practice in lying down, moving attention through the body, observing the breath, and visualizing.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Miriam | Omnyrium",
+    "sourceUrl": "https://www.youtube.com/watch?v=t-jEQFkFM5g",
+    "videoId": "t-jEQFkFM5g",
+    "thumbnail": "https://i.ytimg.com/vi/t-jEQFkFM5g/hqdefault.jpg",
+    "durationSec": 1617,
+    "guidanceLevel": "guided",
+    "moods": [
+      "rest",
+      "evening"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "xuan-lan-respiracion-ujjayi",
+    "speakerId": "xuan-lan",
+    "language": "es",
+    "title": "Respiración ujjayi",
+    "practice": "breath",
+    "description": "A demonstration of the audible ujjayi breath used in yoga.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Xuan Lan Yoga",
+    "sourceUrl": "https://www.youtube.com/watch?v=RyXajBIugZI",
+    "videoId": "RyXajBIugZI",
+    "thumbnail": "https://i.ytimg.com/vi/RyXajBIugZI/hqdefault.jpg",
+    "durationSec": 343,
+    "guidanceLevel": "guided",
+    "moods": [
+      "breath",
+      "focus"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "xuan-lan-meditacion-con-escaneo-corporal",
+    "speakerId": "xuan-lan",
+    "language": "es",
+    "title": "Meditación con escaneo corporal",
+    "practice": "body-scan",
+    "description": "Xuan Lan guides a scan of the body in a session from her yoga studio.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Xuan Lan Yoga",
+    "sourceUrl": "https://www.youtube.com/watch?v=qcYjW-onzZY",
+    "videoId": "qcYjW-onzZY",
+    "thumbnail": "https://i.ytimg.com/vi/qcYjW-onzZY/hqdefault.jpg",
+    "durationSec": 733,
+    "guidanceLevel": "guided",
+    "moods": [
+      "body-scan",
+      "calm"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "yolanda-calvo-meditar-en-la-naturaleza",
+    "speakerId": "yolanda-calvo",
+    "language": "es",
+    "title": "Meditar en la naturaleza",
+    "practice": "walking",
+    "description": "A walking meditation for a beach or a mountain path, guided by Calvo.",
+    "sourceType": "youtube",
+    "sourceName": "YouTube · Yolanda Calvo",
+    "sourceUrl": "https://www.youtube.com/watch?v=3qqomlkRUeo",
+    "videoId": "3qqomlkRUeo",
+    "thumbnail": "https://i.ytimg.com/vi/3qqomlkRUeo/hqdefault.jpg",
+    "durationSec": 1911,
+    "guidanceLevel": "guided",
+    "moods": [
+      "movement",
+      "presence"
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "speakerId": "jorge-luis-borges",
+    "language": "es",
+    "practice": "wonder",
+    "guidanceLevel": "contemplation",
+    "moods": [
+      "poetry",
+      "wonder",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01",
+    "id": "jorge-luis-borges-poemas",
+    "title": "Poemas, 1923–1958",
+    "description": "Borges reads his poems in Buenos Aires in 1958, including “Límites”, “El Golem”, and “La noche cíclica”.",
+    "sourceType": "audio",
+    "sourceName": "Library of Congress, Hispanic Division",
+    "sourceUrl": "https://www.loc.gov/item/2015563151/",
+    "audioUrl": "https://tile.loc.gov/storage-services/service/gdc/gdcahlot/gdcahlot-2009276/JorgeLuisBorges.mp3",
+    "durationSec": 2243
+  },
+  {
+    "speakerId": "jorge-luis-borges",
+    "language": "es",
+    "practice": "wonder",
+    "guidanceLevel": "contemplation",
+    "moods": [
+      "poetry",
+      "wonder",
+      "reflection"
+    ],
+    "verifiedAt": "2026-12-01",
+    "id": "jorge-luis-borges-literatura-cine-tango",
+    "title": "La literatura, el cine y el tango",
+    "description": "In a 1984 interview, Borges considers what film can do with a story and what happened when directors adapted his own.",
+    "sourceType": "youtube",
+    "sourceUrl": "https://www.archivorta.com.ar/asset/jorge-luis-borges-habla-sobre-la-literatura-el-cine-y-el-tango-00-00-1984/",
+    "sourceName": "Archivo Prisma",
+    "videoId": "eDb_HCveylU",
+    "thumbnail": "https://i.ytimg.com/vi/eDb_HCveylU/hqdefault.jpg",
+    "durationSec": 949
+  }
+]

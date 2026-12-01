@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile data/candidates_youtube.json + data/candidates_audio.json -> data/catalog.json.
+"""Compile the curated candidate files into data/catalog.json.
 
 Normalizes speakers, enriches with concise grounded bios, constructs curated
 collections, deduplicates by ID / videoId / audioUrl, and enforces balanced
@@ -8,7 +8,6 @@ ordering so every duration bucket shines.
 from __future__ import annotations
 
 import json
-from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -124,6 +123,7 @@ SPEAKER_META = {
         "order": 18,
     },
     "jorge-luis-borges": {
+        "language": "es",
         "name": "Jorge Luis Borges",
         "tradition": "Literature / Infinity",
         "bio": "Master of labyrinths, mirrors, time, dreams, and quiet philosophical awe.",
@@ -297,6 +297,139 @@ SPEAKER_META = {
         "bio": "Senior Buddhist nun in the Ajahn Chah lineage offering calm, spacious presence and listening.",
         "order": 47,
     },
+    "gonzalo-brito": {
+        "name": "Gonzalo Brito",
+        "tradition": "Mindfulness / Compassion",
+        "bio": "Psychologist and meditation teacher who records guided practices on compassion, forgiveness, and attention to the breath.",
+        "language": "es",
+        "order": 48
+    },
+    "andrea-castillo": {
+        "name": "Andrea Castillo",
+        "tradition": "Insight / IMC",
+        "bio": "A former musicologist, Castillo teaches Insight meditation in Spanish at the Insight Meditation Center.",
+        "language": "es",
+        "order": 49
+    },
+    "enrique-martinez-lozano": {
+        "name": "Enrique Martínez Lozano",
+        "tradition": "Contemplation / Non-Duality",
+        "bio": "Writer and retreat teacher whose exercises explore the difference between what we notice and the awareness that notices it.",
+        "language": "es",
+        "order": 50
+    },
+    "guillermo-myro": {
+        "name": "Guillermo Myro",
+        "tradition": "Mindfulness / MBSR",
+        "bio": "Psychologist who leads body scans, seated practice, and loving-kindness exercises at Experiencing Mindfulness.",
+        "language": "es",
+        "order": 51
+    },
+    "dharmakirti-zuazquita": {
+        "name": "Dharmakirti Zuazquita",
+        "tradition": "Breathworks / Compassion",
+        "bio": "Mindfulness teacher who writes and voices short practices for respiraVida Breathworks.",
+        "language": "es",
+        "order": 52
+    },
+    "mariana-ampudia": {
+        "name": "Mariana Ampudia",
+        "tradition": "Mindfulness / Listening",
+        "bio": "Meditation teacher whose Spanish-language listening practice is part of the UC San Diego Center for Mindfulness audio library.",
+        "language": "es",
+        "order": 53
+    },
+    "zayda-vallejo": {
+        "name": "Zayda Vallejo",
+        "tradition": "Mindfulness / MBSR",
+        "bio": "Mindfulness teacher whose Spanish recordings for UC San Diego include body scans, seated meditations, and loving-kindness practice.",
+        "language": "es",
+        "order": 54
+    },
+    "david-lorey": {
+        "name": "David Lorey",
+        "tradition": "Insight / IMC",
+        "bio": "Insight Meditation Center teacher who leads retreats in Spanish with Andrea Castillo.",
+        "language": "es",
+        "order": 55
+    },
+    "pablo-dors": {
+        "name": "Pablo d’Ors",
+        "tradition": "Christian Contemplation",
+        "bio": "Spanish priest and author of Biografía del silencio. He writes and speaks about listening and the discipline of sitting in silence.",
+        "language": "es",
+        "order": 56
+    },
+    "monica-cavalle": {
+        "name": "Mónica Cavallé",
+        "tradition": "Philosophical Inquiry",
+        "bio": "Spanish philosopher who teaches filosofía sapiencial, the practice of examining how our beliefs shape the way we live.",
+        "language": "es",
+        "order": 57
+    },
+    "dario-sztajnszrajber": {
+        "name": "Darío Sztajnszrajber",
+        "tradition": "Philosophy",
+        "bio": "Argentine philosophy teacher and presenter of Mentira la verdad on Canal Encuentro. His talks begin with everyday questions about knowledge and choice.",
+        "language": "es",
+        "order": 58
+    },
+    "claudio-naranjo": {
+        "name": "Claudio Naranjo",
+        "tradition": "Contemplation / Psychology",
+        "bio": "Chilean psychiatrist and meditation teacher. His foundation preserves recordings of his talks and guided practice.",
+        "language": "es",
+        "order": 59
+    },
+    "vicente-simon": {
+        "name": "Vicente Simón",
+        "tradition": "Mindfulness / Compassion",
+        "bio": "Psychiatrist and professor of psychobiology at the University of Valencia. His recorded practices explore attention, thought, and compassion.",
+        "language": "es",
+        "order": 60
+    },
+    "javier-garcia-campayo": {
+        "name": "Javier García Campayo",
+        "tradition": "Secular Mindfulness",
+        "bio": "Psychiatrist and director of the mindfulness master’s program at the University of Zaragoza.",
+        "language": "es",
+        "order": 61
+    },
+    "gerardo-abboud": {
+        "name": "Gerardo Abboud",
+        "tradition": "Tibetan Buddhism",
+        "bio": "Argentine Buddhist teacher at Khamgar Dongyuling and a Spanish interpreter for the Dalai Lama.",
+        "language": "es",
+        "order": 62
+    },
+    "ramiro-calle": {
+        "name": "Ramiro Calle",
+        "tradition": "Yoga / Meditation",
+        "bio": "Yoga teacher and founder of the Shadak center in Madrid. His teaching includes concentration and loving-kindness practice.",
+        "language": "es",
+        "order": 63
+    },
+    "miriam-omnyrium": {
+        "name": "Miriam (Omnyrium)",
+        "tradition": "Yoga Nidra",
+        "bio": "Yoga teacher who records Spanish yoga nidra sessions for La Isla del Yoga under the name Omnyrium.",
+        "language": "es",
+        "order": 64
+    },
+    "xuan-lan": {
+        "name": "Xuan Lan",
+        "tradition": "Yoga / Breath",
+        "bio": "Yoga teacher and author who teaches breathing, movement, and seated meditation in Spanish.",
+        "language": "es",
+        "order": 65
+    },
+    "yolanda-calvo": {
+        "name": "Yolanda Calvo",
+        "tradition": "Mindfulness",
+        "bio": "Psychologist who records brief practices for quiet attention and longer walking meditations outdoors.",
+        "language": "es",
+        "order": 66
+    },
 }
 
 SPEAKER_ALIASES = {
@@ -337,6 +470,7 @@ def normalize_clip(c: dict) -> dict:
         "title": c["title"].strip(),
         "speaker": speaker_name,
         "speakerId": sid,
+        "language": c.get("language", (meta or {}).get("language", "en")),
         "tradition": tradition,
         "practice": c.get("practice", "guided"),
         "moods": list(dict.fromkeys(c.get("moods") or ["presence"])),
@@ -353,7 +487,7 @@ def normalize_clip(c: dict) -> dict:
         "description": c.get("description", "").strip(),
         "guidanceLevel": c.get("guidanceLevel", "guided"),
         "lockScreenReady": src_type == "audio",
-        "verifiedAt": c.get("verifiedAt") or date.today().isoformat(),
+        "verifiedAt": c["verifiedAt"],
     }
 
 
@@ -365,6 +499,13 @@ def build_collections(clips: list[dict]) -> list[dict]:
             "title": "5-Minute Resets",
             "subtitle": "Crisp 3–7 min sits between meetings or before work.",
             "filter": {"minDur": 150, "maxDur": 430},
+        },
+        {
+            "id": "en-espanol",
+            "kicker": "Spanish",
+            "title": "En español",
+            "subtitle": "Guided sits, quiet inquiry, and talks in Spanish.",
+            "filter": {"language": "es"},
         },
         {
             "id": "wonder-play",
@@ -425,11 +566,8 @@ def build_collections(clips: list[dict]) -> list[dict]:
 
 def main():
     raw_all = []
-    for name in ("candidates_wonder.json", "candidates_audio.json", "candidates_youtube.json"):
-        p = DATA / name
-        if p.exists():
-            items = json.loads(p.read_text())
-            raw_all.extend(items)
+    for name in ("candidates_wonder.json", "candidates_audio.json", "candidates_youtube.json", "candidates_spanish.json"):
+        raw_all.extend(json.loads((DATA / name).read_text()))
 
     seen_ids = set()
     seen_yt = set()
@@ -477,6 +615,7 @@ def main():
         sample = next(c for c in clips if c["speakerId"] == sid)
         speakers.append({
             "id": sid,
+            "language": (meta or {}).get("language", sample["language"]),
             "name": meta["name"] if meta else sample["speaker"],
             "tradition": meta["tradition"] if meta else sample["tradition"],
             "bio": meta["bio"] if meta else f"Contemplative teacher ({sample['tradition']}).",
@@ -489,7 +628,7 @@ def main():
 
     out = {
         "meta": {
-            "compiledAt": date.today().isoformat(),
+            "compiledAt": max(c["verifiedAt"] for c in clips),
             "totalClips": len(clips),
             "audioClips": sum(1 for c in clips if c["lockScreenReady"]),
             "youtubeClips": sum(1 for c in clips if c["sourceType"] == "youtube"),

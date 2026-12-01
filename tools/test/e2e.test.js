@@ -83,10 +83,10 @@ async function testMobileFlow(browserType, deviceName) {
   ok(sit5Count >= 4, `[${deviceName}] 5m bucket shows ${sit5Count} clips`);
 
   // Roll another pick updates preview strip
-  const beforeRoll = await page.textContent('.roll-preview-title');
+  const beforeRoll = await page.textContent('.pick-title');
   await page.click('[data-act="sit-shuffle"]');
   await page.waitForTimeout(100);
-  const afterRoll = await page.textContent('.roll-preview-title');
+  const afterRoll = await page.textContent('.pick-title');
   ok(afterRoll && afterRoll !== beforeRoll, `[${deviceName}] Roll button cycles preview ("${beforeRoll}" -> "${afterRoll}")`);
 
   // Wonder & Play filter on Sit
@@ -131,13 +131,49 @@ async function testMobileFlow(browserType, deviceName) {
 
   // Clear search and test speaker bio card
   await page.click('[data-act="lib-clear-q"]');
+  const resultIds = () => page.locator('#lib-results-wrap .clip-card').evaluateAll(rows => rows.map(el => el.dataset.clipId));
+  const spanishIds = await page.evaluate(() => window.__still.catalog.clips.filter(c => c.language === 'es').map(c => c.id));
+  const isSpanishShelf = async () => JSON.stringify(await resultIds()) === JSON.stringify(spanishIds);
+  await page.selectOption('[data-filter="libLanguage"]', 'es');
+  ok(await isSpanishShelf(), `[${deviceName}] Español filter returns exactly the Spanish recordings`);
+  const stableRow = await page.locator('#lib-results-wrap .clip-card').first().elementHandle();
+  await stableRow.$eval('[data-act="toggle-fav"]', b => b.click());
+  ok(await stableRow.evaluate(el => el.isConnected && el.querySelector('.clip-fav').getAttribute('aria-pressed') === 'true'),
+    `[${deviceName}] saving preserves the Library row and updates its pressed state`);
+  await page.selectOption('[data-filter="libLanguage"]', 'all');
+  await page.selectOption('[data-filter="libSort"]', 'es');
+  ok((await resultIds()).slice(0, spanishIds.length).every(id => spanishIds.includes(id)), `[${deviceName}] Español first sorts mixed results`);
+  await page.selectOption('[data-filter="libSort"]', 'all');
+  await page.fill('#lib-search', 'espanol');
+  ok(await isSpanishShelf(), `[${deviceName}] accent-insensitive language search`);
+  await page.click('[data-act="lib-clear-q"]');
+  await page.click('[data-coll="en-espanol"]');
+  ok(await isSpanishShelf(), `[${deviceName}] En español collection matches the language filter`);
+  await page.click('[data-act="lib-reset"]');
+  await page.click('#tabbar button[data-tab="practice"]');
+  await page.click('[data-act="open-settings"]');
+  await page.click('[data-act="set-languages"][data-val="es"]');
+  await page.click('#sheet [data-act="sheet-close"]');
+  await page.reload({ waitUntil: 'networkidle' });
+  await page.waitForSelector('.pick-title');
+  const spanishPick = await page.textContent('.pick-title');
+  ok(await page.evaluate(title => window.__still.catalog.clips.some(c => c.language === 'es' && c.title === title), spanishPick),
+    `[${deviceName}] Spanish Sit preference survives reload`);
+  await page.click('[data-act="sit-bucket"][data-bucket="3"]');
+  await page.click('[data-act="sit-practice"][data-practice="sleep-nsdr"]');
+  ok(await page.isVisible('#screen-sit .empty-state'), `[${deviceName}] sparse Spanish style has a recoverable empty state`);
+  await page.click('[data-act="sit-reset-filters"]');
+  ok(await page.isVisible('.pick-title'), `[${deviceName}] clearing style restores a Spanish pick`);
+  await page.click('#tabbar button[data-tab="library"]');
   await page.click('#screen-library [data-act="lib-speaker"][data-speaker="alan-watts"]');
   await page.waitForTimeout(120);
-  ok(await page.isVisible('.speaker-bio-card'), `[${deviceName}] Speaker bio card renders`);
+  ok(await page.isVisible('.speaker-bio'), `[${deviceName}] Speaker bio card renders`);
 
   // Add custom clip flow
   await page.click('[data-act="open-add-clip"]');
   await page.waitForSelector('#add-clip-form');
+  ok(await page.inputValue('#ac-language') === 'es', `[${deviceName}] Add a clip inherits Español`);
+  await page.selectOption('#ac-language', 'en');
   await page.fill('#ac-url', 'https://youtu.be/tw7XBKhZJh4?t=60');
   await page.fill('#ac-title', 'Custom 5m Test Clip');
   await page.fill('#ac-speaker', 'Sam Harris');
@@ -146,9 +182,11 @@ async function testMobileFlow(browserType, deviceName) {
   await page.click('#add-clip-form button[type="submit"]');
   await page.waitForTimeout(250);
   ok(await page.isVisible('#player-sheet'), `[${deviceName}] Custom clip opens player sheet`);
+  ok(await page.evaluate(() => window.__still.state.customClips[0].language === 'en'), `[${deviceName}] custom clip stores its selected language`);
   const plTitle = await page.textContent('#pl-title');
   ok(plTitle.includes('Custom 5m Test Clip'), `[${deviceName}] Player shows custom clip title`);
   ok(await page.isVisible('#pl-excerpt-row'), `[${deviceName}] Excerpt pill shown for 1:00-6:00 segment`);
+  await page.evaluate(() => window.__still.Player.seekTo(280));
 
   // Dim veil open & wake
   await page.click('#pl-dim-btn');
@@ -161,6 +199,8 @@ async function testMobileFlow(browserType, deviceName) {
   // Log sit manually -> completion sheet with feeling pill -> saves session
   await page.click('[data-act="player-done"]');
   await page.waitForSelector('#done-feelings');
+  ok(await page.evaluate(() => window.__still.state.sessions[0].durationSec <= 60),
+    `[${deviceName}] logging after a seek credits only the minimum sit`);
   await page.click('#done-feelings [data-feel="clearer"]');
   await page.fill('#done-note', 'Spacious and calm');
   await page.click('#done-save');
@@ -178,7 +218,7 @@ async function testMobileFlow(browserType, deviceName) {
     const el = document.getElementById('timer-slider');
     el.value = '17';
     el.dispatchEvent(new Event('input', { bubbles: true }));
-    return document.getElementById('timer-slider') === el && document.getElementById('timer-clock').textContent === '17:00';
+    return document.getElementById('timer-slider') === el && document.getElementById('timer-clock').textContent === '17';
   });
   ok(sliderSurvived, `[${deviceName}] Timer slider updates clock in-place without recreating input`);
   await page.click('[data-act="timer-prep"][data-val="10"]');
@@ -187,6 +227,7 @@ async function testMobileFlow(browserType, deviceName) {
   await page.click('[data-act="timer-pause"]');
   await page.waitForTimeout(100);
   ok((await page.textContent('#timer-phase')).trim() === 'Paused', `[${deviceName}] Silent timer pauses cleanly during prep`);
+  ok(/^0:(0\d|10)$/.test(await page.textContent('#timer-clock')), `[${deviceName}] paused prep clock keeps settle-in seconds`);
   await page.click('[data-act="timer-end"]');
   await page.waitForTimeout(120);
 
@@ -195,7 +236,7 @@ async function testMobileFlow(browserType, deviceName) {
   await page.click('[data-act="timer-start"]');
   await page.waitForTimeout(300);
   const timerPhase = await page.textContent('#timer-phase');
-  ok(timerPhase.trim() === 'In silence', `[${deviceName}] Silent timer starts ("${timerPhase.trim()}")`);
+  ok(timerPhase.trim() === 'Sitting', `[${deviceName}] Silent timer starts ("${timerPhase.trim()}")`);
   await page.click('[data-act="timer-pause"]');
   await page.waitForTimeout(120);
   ok((await page.textContent('#timer-phase')).trim() === 'Paused', `[${deviceName}] Silent timer pauses cleanly`);
@@ -205,14 +246,18 @@ async function testMobileFlow(browserType, deviceName) {
   // Practice screen: verify logged sit, feeling badge, Voices Explored, 84-day heatmap, dark mode
   await page.click('#tabbar button[data-tab="practice"]');
   await page.waitForSelector('.heatmap');
-  const heatCells = await page.locator('.hm-cell').count();
+  const heatCells = await page.locator('.hm-cell:not(.pad)').count();
   ok(heatCells === 84, `[${deviceName}] 12-week heatmap renders 84 cells`);
   const litVoices = await page.locator('.const-pill.lit').count();
   ok(litVoices >= 1, `[${deviceName}] Voices Explored lights up logged speaker (${litVoices})`);
   const practiceText = await page.textContent('#screen-practice');
-  ok(practiceText.includes('Spacious and calm') && practiceText.includes('clearer'), `[${deviceName}] Logged session shows feeling + note`);
+  ok(practiceText.includes('Spacious and calm') && practiceText.toLowerCase().includes('clearer'), `[${deviceName}] Logged session shows feeling + note`);
 
+  await page.click('[data-act="open-settings"]');
+  await page.waitForSelector('#sheet [data-act="set-theme"]');
   await page.click('[data-act="set-theme"][data-val="dark"]');
+  await page.click('#sheet [data-act="sheet-close"]');
+  await page.waitForTimeout(120);
   const themeAttr = await page.evaluate(() => document.documentElement.getAttribute('data-theme'));
   ok(themeAttr === 'dark', `[${deviceName}] Dark theme toggle applies`);
 
@@ -246,7 +291,7 @@ async function testLiveAudioPlaybackInBrowser() {
   await page.goto(BASE, { waitUntil: 'networkidle' });
   await page.waitForSelector('.clip-card');
 
-  // Test real direct audio metadata loading in iOS WebKit <audio> across 6 distinct sources!
+  // Exercise six English publishers and two Spanish sources in WebKit's native player.
   const sampleAudio = await page.evaluate(() => {
     const au = window.__still.catalog.clips.filter(c => c.lockScreenReady);
     const seen = new Set();
@@ -256,46 +301,55 @@ async function testLiveAudioPlaybackInBrowser() {
       if (!seen.has(k)) { seen.add(k); picks.push(c); }
       if (picks.length >= 6) break;
     }
-    return picks;
+    return picks.concat(au.find(c => c.language === 'es' && c.speakerId === 'dharmakirti-zuazquita'),
+      au.find(c => c.language === 'es' && c.speakerId === 'jorge-luis-borges'));
   });
 
   for (const clip of sampleAudio) {
-    const meta = await page.evaluate(url => new Promise(resolve => {
-      const a = document.createElement('audio');
-      a.preload = 'metadata';
-      const to = setTimeout(() => resolve({ ok: false, reason: 'timeout' }), 15000);
-      a.onloadedmetadata = () => {
-        clearTimeout(to);
-        resolve({ ok: true, dur: isFinite(a.duration) ? Math.round(a.duration) : 0, rs: a.readyState });
-      };
-      a.onerror = () => { clearTimeout(to); resolve({ ok: false, reason: 'error' }); };
-      a.src = url;
-    }), clip.audioUrl);
-    ok(meta.ok && meta.rs >= 1, `[Live WebKit <audio>] "${clip.title}" (${clip.sourceName}, rs=${meta.rs}, dur=${meta.dur}s)`);
-  }
-
-  if (LIVE_URL) {
-    const swReady = await page.evaluate(async () => {
-      if (!('serviceWorker' in navigator)) return false;
-      const reg = await navigator.serviceWorker.ready;
-      return Boolean(reg && reg.active);
-    });
-    ok(swReady, '[WebKit] Service Worker registered and active');
-
-    await ctx.setOffline(true);
-    await page.reload({ waitUntil: 'domcontentloaded' });
-    await page.waitForSelector('.clip-card', { timeout: 5000 });
-    const offlineClips = await page.locator('#screen-sit .clip-card').count();
-    ok(offlineClips >= 4, `[Offline] App reloads offline from SW cache (${offlineClips} clips visible)`);
+    await page.evaluate(url => {
+      const audio = document.createElement('audio');
+      audio.id = 'metadata-probe';
+      audio.preload = 'metadata';
+      document.body.append(audio);
+      audio.src = url;
+    }, clip.audioUrl);
+    const result = await page.waitForFunction(() => {
+      const a = document.getElementById('metadata-probe');
+      if (a.error) return { error: a.error.message || a.error.code };
+      if (a.readyState >= 1) return { rs: a.readyState, dur: Number.isFinite(a.duration) ? Math.round(a.duration) + 's' : 'unknown' };
+    }, null, { timeout: 20000 }).catch(() => null);
+    const meta = result ? await result.jsonValue() : { error: 'metadata timeout' };
+    ok(meta.rs >= 1, `[Live WebKit <audio>] "${clip.title}" (${clip.sourceName}, ${meta.error || `rs=${meta.rs}, dur=${meta.dur}`})`);
+    await page.locator('#metadata-probe').evaluate(a => { a.removeAttribute('src'); a.load(); a.remove(); });
   }
 
   await browser.close();
+}
+
+async function testLiveOfflineReload() {
+  // Playwright WebKit's simulated offline mode blocks the worker too.
+  // update.test.js exercises WebKit separately with its HTTP server shut down.
+  const browser = await chromium.launch();
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    const page = await ctx.newPage();
+    await page.goto(BASE);
+    await page.waitForFunction(() => navigator.serviceWorker.controller?.state === 'activated');
+    await ctx.setOffline(true);
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('.clip-card');
+    const offlineClips = await page.locator('#screen-sit .clip-card').count();
+    ok(offlineClips >= 4, `[Offline] App reloads offline from SW cache (${offlineClips} clips visible)`);
+  } finally {
+    await browser.close();
+  }
 }
 
 (async () => {
   await testMobileFlow(webkit, 'iPhone SE');
   await testMobileFlow(webkit, 'iPhone 13');
   await testLiveAudioPlaybackInBrowser();
+  if (LIVE_URL) await testLiveOfflineReload();
 
   if (fails) {
     console.error(`\n${fails} E2E test(s) FAILED.`);

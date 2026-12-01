@@ -3,7 +3,7 @@
    instantly and the silent timer works 100% offline.
    Bump VERSION (and js/store.js VERSION) on every deploy; installed phones
    pick up the update the next time they open Still online. */
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.2.0';
 const CACHE = 'still-' + VERSION;
 const ASSETS = [
   './',
@@ -55,7 +55,7 @@ self.addEventListener('fetch', e => {
     if (hit) return hit;
     try {
       const res = await fetch(e.request);
-      if (res.ok) cache.put(e.request, res.clone());
+      if (res.status === 200) cache.put(e.request, res.clone()).catch(() => {});
       return res;
     } catch (_) {
       if (e.request.mode === 'navigate') {

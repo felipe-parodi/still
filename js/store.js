@@ -5,8 +5,18 @@
    (localStorage), with one-tap JSON backup export/import.
    ============================================================ */
 window.StillStore = (() => {
-  const VERSION = '1.0.0'; // keep in sync with sw.js
+  const VERSION = '1.2.0'; // keep in sync with sw.js
   const KEY = 'still:v1';
+  const LANGUAGES = [
+    { id: 'en', label: 'English', search: 'English inglés' },
+    { id: 'es', label: 'Español', search: 'Español Spanish castellano' },
+  ];
+  function clipLanguage(value) {
+    return LANGUAGES.some(l => l.id === value) ? value : 'en';
+  }
+  function preferredLanguage(value) {
+    return value === 'both' ? value : clipLanguage(value);
+  }
 
   const DURATION_BUCKETS = [
     { id: '3',  label: '~3m',  target: 180,  min: 60,   max: 255,      desc: 'Quick breath & reset' },
@@ -60,6 +70,7 @@ window.StillStore = (() => {
         clipClosingBell: true,
         autoDimSec: 25,         // 0 | 25 | 45
         preferAudio: false,
+        languages: 'en',
         playbackRate: 1,
         dailyGoalMin: 5,        // 5 | 10 | 15 | 20
         weeklyDaysGoal: 5,
@@ -79,6 +90,27 @@ window.StillStore = (() => {
     };
   }
 
+  /* Records from storage or a backup file are untrusted: drop anything that would crash stats/rendering */
+  function cleanSessions(list) {
+    if (!Array.isArray(list)) return [];
+    return list
+      .filter(x => x && typeof x === 'object' && Number.isFinite(Number(x.completedAt)))
+      .map(x => ({
+        ...x,
+        id: String(x.id || ('s_' + Number(x.completedAt).toString(36))),
+        title: String(x.title || 'Sit'),
+        speaker: String(x.speaker || ''),
+        completedAt: Number(x.completedAt),
+        durationSec: Math.max(0, Number(x.durationSec) || 60),
+      }));
+  }
+  function cleanIds(list) {
+    return Array.isArray(list) ? list.filter(x => typeof x === 'string') : [];
+  }
+  function cleanRecent(list) {
+    return Array.isArray(list) ? list.filter(x => x && typeof x === 'object' && typeof x.clipId === 'string') : [];
+  }
+
   function load() {
     const base = defaults();
     try {
@@ -91,12 +123,13 @@ window.StillStore = (() => {
         settings: {
           ...base.settings,
           ...(d.settings || {}),
+          languages: preferredLanguage(d.settings?.languages),
           timer: { ...base.settings.timer, ...((d.settings && d.settings.timer) || {}) },
         },
-        sessions: Array.isArray(d.sessions) ? d.sessions : [],
-        favorites: Array.isArray(d.favorites) ? d.favorites : [],
-        recent: Array.isArray(d.recent) ? d.recent : [],
-        customClips: Array.isArray(d.customClips) ? d.customClips : [],
+        sessions: cleanSessions(d.sessions),
+        favorites: cleanIds(d.favorites),
+        recent: cleanRecent(d.recent),
+        customClips: Array.isArray(d.customClips) ? d.customClips.map(sanitizeCustomClip).filter(Boolean) : [],
       };
     } catch (_) {
       return base;
@@ -242,7 +275,7 @@ window.StillStore = (() => {
       gCursor = new Date(gCursor.getFullYear(), gCursor.getMonth(), gCursor.getDate() - 1);
     }
 
-    // Best streak across all history
+    // Best streak across all history (active days, tolerating single rest days)
     const daysSorted = Object.keys(byDay).sort();
     let bestStreak = 0;
     let run = 0;
@@ -252,7 +285,7 @@ window.StillStore = (() => {
       const cur = new Date(yy, mm - 1, dd);
       if (prevDate) {
         const diff = Math.round((cur - prevDate) / 86400000);
-        run = diff === 1 ? run + 1 : 1;
+        run = diff <= 2 ? run + 1 : 1; // same one-rest-day grace as graceStreak
       } else {
         run = 1;
       }
@@ -389,6 +422,7 @@ window.StillStore = (() => {
   function addCustomClip(clip) {
     const clean = {
       ...clip,
+      language: clipLanguage(clip.language ?? state.settings.languages),
       id: clip.id || ('custom-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 5)),
       custom: true,
       verifiedAt: ymd(new Date()),
@@ -424,7 +458,7 @@ window.StillStore = (() => {
   }
 
   function sanitizeCustomClip(c) {
-    if (!c || typeof c !== 'object') return null;
+    if (!c || typeof c !== 'object' || typeof c.id !== 'string' || !c.id) return null;
     const srcUrl = safeHttpUrl(c.sourceUrl);
     if (!srcUrl) return null;
     const isAudio = c.sourceType === 'audio';
@@ -432,6 +466,8 @@ window.StillStore = (() => {
     if (isAudio && !audioUrl) return null;
     return {
       ...c,
+      language: clipLanguage(c.language),
+      moods: Array.isArray(c.moods) ? c.moods.filter(m => typeof m === 'string') : [],
       sourceUrl: srcUrl,
       audioUrl,
       thumbnail: c.thumbnail ? safeHttpUrl(c.thumbnail) || null : null,
@@ -449,6 +485,7 @@ window.StillStore = (() => {
     const rawSettings = {
       ...base.settings,
       ...(payload.settings || {}),
+      languages: preferredLanguage(payload.settings?.languages),
       timer: { ...base.settings.timer, ...((payload.settings && payload.settings.timer) || {}) },
     };
     rawSettings.dailyGoalMin = Math.max(1, Math.min(180, Number(rawSettings.dailyGoalMin) || 5));
@@ -460,9 +497,9 @@ window.StillStore = (() => {
       ...base,
       ...payload,
       settings: rawSettings,
-      sessions: Array.isArray(payload.sessions) ? payload.sessions : [],
-      favorites: Array.isArray(payload.favorites) ? payload.favorites : [],
-      recent: Array.isArray(payload.recent) ? payload.recent : [],
+      sessions: cleanSessions(payload.sessions),
+      favorites: cleanIds(payload.favorites),
+      recent: cleanRecent(payload.recent),
       customClips: Array.isArray(payload.customClips)
         ? payload.customClips.map(sanitizeCustomClip).filter(Boolean)
         : [],
@@ -490,19 +527,13 @@ window.StillStore = (() => {
     const recentCutoff = now.getTime() - 48 * 3600 * 1000;
     const recentIds = new Set(state.recent.filter(r => r.playedAt > recentCutoff).map(r => r.clipId));
 
-    let pool = allClips.filter(c => {
+    const language = state.settings.languages;
+    const pool = allClips.filter(c => {
+      if (language !== 'both' && (c.language || 'en') !== language) return false;
       if (lockScreenOnly && !c.lockScreenReady) return false;
       if (practice && practice !== 'all' && c.practice !== practice) return false;
       return c.durationSec >= bucket.min && c.durationSec <= bucket.max;
     });
-
-    // If strict filter yielded very few, broaden gently around target
-    if (pool.length < 3 && practice === 'all') {
-      pool = allClips.filter(c => {
-        if (lockScreenOnly && !c.lockScreenReady) return false;
-        return Math.abs(c.durationSec - bucket.target) <= Math.max(240, bucket.target * 0.55);
-      });
-    }
 
     const featuredSpeakers = new Set([
       'sam-harris', 'alan-watts', 'anthony-de-mello', 'rob-burbea',
@@ -631,6 +662,7 @@ window.StillStore = (() => {
 
   return {
     VERSION,
+    LANGUAGES,
     DURATION_BUCKETS,
     PRACTICES,
     FEELINGS,
